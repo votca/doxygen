@@ -5,6 +5,7 @@ var classvotca_1_1xtp_1_1DftGwBse =
     [ "CheckStoredRun", "classvotca_1_1xtp_1_1DftGwBse.html#abd3b550a6c352687da711434e5aa43a0", null ],
     [ "ComputeExcitedStateForces", "classvotca_1_1xtp_1_1DftGwBse.html#a535dcae901a7f6d4e6f607344fffcf48", null ],
     [ "ComputeQPGradients", "classvotca_1_1xtp_1_1DftGwBse.html#ad640a0cb97c9583acc02466c66b64845", null ],
+    [ "ComputeRelaxedDensity", "classvotca_1_1xtp_1_1DftGwBse.html#ae7db482d774a98a71ffd7ae68e5f00ef", null ],
     [ "FollowState", "classvotca_1_1xtp_1_1DftGwBse.html#a9746d61c8ed0213734a9c1d64730eee8", null ],
     [ "Identify", "classvotca_1_1xtp_1_1DftGwBse.html#abac0d6f773696b1085bd45d475bca938", null ],
     [ "ParseLevels", "classvotca_1_1xtp_1_1DftGwBse.html#ab9a551c4c4796b285415e092fda1c1f9", null ],
@@ -24,6 +25,7 @@ var classvotca_1_1xtp_1_1DftGwBse =
     [ "mpsfile_", "classvotca_1_1xtp_1_1DftGwBse.html#a37603c04a060e83f317c3dda148878c5", null ],
     [ "package_options_", "classvotca_1_1xtp_1_1DftGwBse.html#a2f32b33eac20700b5fa64c14ec47e42f", null ],
     [ "qp_gradients_", "classvotca_1_1xtp_1_1DftGwBse.html#abb45d3791b9dcf55ee2c2e7799e81fe6", null ],
+    [ "relaxed_density_", "classvotca_1_1xtp_1_1DftGwBse.html#aa5de5445dd1336251c2f8557f887f518", null ],
     [ "xml_output_", "classvotca_1_1xtp_1_1DftGwBse.html#a8019e5d312f2eb74bb9d934b776701c4", null ],
     [ "xyzfile_", "classvotca_1_1xtp_1_1DftGwBse.html#af23fc900f71e2da7b6af0cf91183133a", null ]
 ];

@@ -1,5 +1,13 @@
 var NAVTREEINDEX38 =
 {
+"classvotca_1_1xtp_1_1JobTopology.html#ae6186fdca6cc753605b98c024d683f98":[2,0,3,2,131,0],
+"classvotca_1_1xtp_1_1JobTopology.html#ae6186fdca6cc753605b98c024d683f98":[3,0,3,2,127,0],
+"classvotca_1_1xtp_1_1JobTopology.html#af6dcc9662a34dc1b6cd200786dadfec4":[2,0,3,2,131,9],
+"classvotca_1_1xtp_1_1JobTopology.html#af6dcc9662a34dc1b6cd200786dadfec4":[3,0,3,2,127,9],
+"classvotca_1_1xtp_1_1Job_1_1JobResult.html":[2,0,3,2,128,0],
+"classvotca_1_1xtp_1_1Job_1_1JobResult.html":[3,0,3,2,124,0],
+"classvotca_1_1xtp_1_1Job_1_1JobResult.html#a253a9870657d64987540a541dec83189":[2,0,3,2,128,0,0],
+"classvotca_1_1xtp_1_1Job_1_1JobResult.html#a253a9870657d64987540a541dec83189":[3,0,3,2,124,0,0],
 "classvotca_1_1xtp_1_1Job_1_1JobResult.html#a41414bab3eeec4cd2ea7592cb7032e64":[2,0,3,2,128,0,14],
 "classvotca_1_1xtp_1_1Job_1_1JobResult.html#a41414bab3eeec4cd2ea7592cb7032e64":[3,0,3,2,124,0,14],
 "classvotca_1_1xtp_1_1Job_1_1JobResult.html#a45bd730469c054eaa2dac1c51942b9ad":[2,0,3,2,128,0,10],
@@ -241,13 +249,5 @@ var NAVTREEINDEX38 =
 "classvotca_1_1xtp_1_1LatticeGen.html":[2,0,3,2,272],
 "classvotca_1_1xtp_1_1LatticeGen.html":[3,0,3,2,268],
 "classvotca_1_1xtp_1_1LatticeGen.html#a06246df001c82bebbf59cbd8a7505dcb":[2,0,3,2,272,0],
-"classvotca_1_1xtp_1_1LatticeGen.html#a06246df001c82bebbf59cbd8a7505dcb":[3,0,3,2,268,0],
-"classvotca_1_1xtp_1_1LatticeGen.html#a24a64f6e70aadccef41fd0a090ff280f":[2,0,3,2,272,2],
-"classvotca_1_1xtp_1_1LatticeGen.html#a24a64f6e70aadccef41fd0a090ff280f":[3,0,3,2,268,2],
-"classvotca_1_1xtp_1_1LatticeGen.html#a33ceef52fb3989dd4a441f7841c10389":[2,0,3,2,272,1],
-"classvotca_1_1xtp_1_1LatticeGen.html#a33ceef52fb3989dd4a441f7841c10389":[3,0,3,2,268,1],
-"classvotca_1_1xtp_1_1LatticeGen.html#a9697a951c9bc036f9c6c1b57a54a7bd8":[2,0,3,2,272,6],
-"classvotca_1_1xtp_1_1LatticeGen.html#a9697a951c9bc036f9c6c1b57a54a7bd8":[3,0,3,2,268,6],
-"classvotca_1_1xtp_1_1LatticeGen.html#aa0c3f6ead3e372e2fb3026c16213bd2a":[2,0,3,2,272,7],
-"classvotca_1_1xtp_1_1LatticeGen.html#aa0c3f6ead3e372e2fb3026c16213bd2a":[3,0,3,2,268,7]
+"classvotca_1_1xtp_1_1LatticeGen.html#a06246df001c82bebbf59cbd8a7505dcb":[3,0,3,2,268,0]
 };

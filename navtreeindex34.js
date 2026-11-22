@@ -1,5 +1,13 @@
 var NAVTREEINDEX34 =
 {
+"classvotca_1_1xtp_1_1GW_1_1QPFunc.html#a5ef4633ab577af75fc1aacb4ad28efd4":[2,0,3,2,118,2,0],
+"classvotca_1_1xtp_1_1GW_1_1QPFunc.html#a5ef4633ab577af75fc1aacb4ad28efd4":[3,0,3,2,114,2,0],
+"classvotca_1_1xtp_1_1GW_1_1QPFunc.html#a6be521fb152dde52e19c4dafffdfd543":[2,0,3,2,118,2,10],
+"classvotca_1_1xtp_1_1GW_1_1QPFunc.html#a6be521fb152dde52e19c4dafffdfd543":[3,0,3,2,114,2,10],
+"classvotca_1_1xtp_1_1GW_1_1QPFunc.html#a9e2538b93a0d4502d218eb8d93deb64d":[2,0,3,2,118,2,2],
+"classvotca_1_1xtp_1_1GW_1_1QPFunc.html#a9e2538b93a0d4502d218eb8d93deb64d":[3,0,3,2,114,2,2],
+"classvotca_1_1xtp_1_1GW_1_1QPFunc.html#ab47b31aa50c64c538f8c9fffba1f709a":[2,0,3,2,118,2,6],
+"classvotca_1_1xtp_1_1GW_1_1QPFunc.html#ab47b31aa50c64c538f8c9fffba1f709a":[3,0,3,2,114,2,6],
 "classvotca_1_1xtp_1_1GW_1_1QPFunc.html#aca28010ec2572a67061864a67411e890":[2,0,3,2,118,2,5],
 "classvotca_1_1xtp_1_1GW_1_1QPFunc.html#aca28010ec2572a67061864a67411e890":[3,0,3,2,114,2,5],
 "classvotca_1_1xtp_1_1GW_1_1QPFunc.html#af9ddb9fb3e7e5049b10d571a503084c3":[2,0,3,2,118,2,14],
@@ -241,13 +249,5 @@ var NAVTREEINDEX34 =
 "classvotca_1_1xtp_1_1GaussianPrimitive.html":[2,0,3,2,35],
 "classvotca_1_1xtp_1_1GaussianPrimitive.html":[3,0,3,2,31],
 "classvotca_1_1xtp_1_1GaussianPrimitive.html#a5289a57864c0a165993b899bca80e1d0":[2,0,3,2,35,2],
-"classvotca_1_1xtp_1_1GaussianPrimitive.html#a5289a57864c0a165993b899bca80e1d0":[3,0,3,2,31,2],
-"classvotca_1_1xtp_1_1GaussianPrimitive.html#a71b52911e2d559ce2c0b95be3a7e1a17":[2,0,3,2,35,4],
-"classvotca_1_1xtp_1_1GaussianPrimitive.html#a71b52911e2d559ce2c0b95be3a7e1a17":[3,0,3,2,31,4],
-"classvotca_1_1xtp_1_1GaussianPrimitive.html#a7fcbca1742b3b2853cdb5519b402920a":[2,0,3,2,35,3],
-"classvotca_1_1xtp_1_1GaussianPrimitive.html#a7fcbca1742b3b2853cdb5519b402920a":[3,0,3,2,31,3],
-"classvotca_1_1xtp_1_1GaussianPrimitive.html#aae25a7804eebf4a69d0e3268b84a3f54":[2,0,3,2,35,1],
-"classvotca_1_1xtp_1_1GaussianPrimitive.html#aae25a7804eebf4a69d0e3268b84a3f54":[3,0,3,2,31,1],
-"classvotca_1_1xtp_1_1GaussianPrimitive.html#af57cd04bdb8968531272c34ed6b7aa6f":[2,0,3,2,35,0],
-"classvotca_1_1xtp_1_1GaussianPrimitive.html#af57cd04bdb8968531272c34ed6b7aa6f":[3,0,3,2,31,0]
+"classvotca_1_1xtp_1_1GaussianPrimitive.html#a5289a57864c0a165993b899bca80e1d0":[3,0,3,2,31,2]
 };

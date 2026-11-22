@@ -1,5 +1,13 @@
 var NAVTREEINDEX36 =
 {
+"classvotca_1_1xtp_1_1GridBoxAccumulator.html#acbe33c8a16ec749b4b25d13f1f4bb44d":[2,0,3,2,117,2],
+"classvotca_1_1xtp_1_1GridBoxAccumulator.html#acbe33c8a16ec749b4b25d13f1f4bb44d":[3,0,3,2,113,2],
+"classvotca_1_1xtp_1_1GridBoxAccumulator.html#af99dc7fff51c820ea662fd2064dbe8dd":[2,0,3,2,117,6],
+"classvotca_1_1xtp_1_1GridBoxAccumulator.html#af99dc7fff51c820ea662fd2064dbe8dd":[3,0,3,2,113,6],
+"classvotca_1_1xtp_1_1GridContainers.html":[2,0,3,2,114],
+"classvotca_1_1xtp_1_1GridContainers.html":[3,0,3,2,110],
+"classvotca_1_1xtp_1_1GridContainers.html#a6995718c0584c6100c961095763447c7":[2,0,3,2,114,3],
+"classvotca_1_1xtp_1_1GridContainers.html#a6995718c0584c6100c961095763447c7":[3,0,3,2,110,3],
 "classvotca_1_1xtp_1_1GridContainers.html#acf461425ce731ad25e036d4eec7db4ea":[2,0,3,2,114,4],
 "classvotca_1_1xtp_1_1GridContainers.html#acf461425ce731ad25e036d4eec7db4ea":[3,0,3,2,110,4],
 "classvotca_1_1xtp_1_1HamiltonianOperator.html":[2,0,3,2,51],
@@ -241,13 +249,5 @@ var NAVTREEINDEX36 =
 "classvotca_1_1xtp_1_1InactiveScreening.html#a177e1420c1187300321c76fc636f2e04":[2,0,3,2,127,2],
 "classvotca_1_1xtp_1_1InactiveScreening.html#a177e1420c1187300321c76fc636f2e04":[3,0,3,2,123,2],
 "classvotca_1_1xtp_1_1InactiveScreening.html#a43da42024c202b88fdbe7ee2516a3b1b":[2,0,3,2,127,4],
-"classvotca_1_1xtp_1_1InactiveScreening.html#a43da42024c202b88fdbe7ee2516a3b1b":[3,0,3,2,123,4],
-"classvotca_1_1xtp_1_1InactiveScreening.html#a662e53e6b3714262295f33ef6548a406":[2,0,3,2,127,5],
-"classvotca_1_1xtp_1_1InactiveScreening.html#a662e53e6b3714262295f33ef6548a406":[3,0,3,2,123,5],
-"classvotca_1_1xtp_1_1InactiveScreening.html#a9d10ba5a40982285d8b466985cb768f2":[2,0,3,2,127,11],
-"classvotca_1_1xtp_1_1InactiveScreening.html#a9d10ba5a40982285d8b466985cb768f2":[3,0,3,2,123,11],
-"classvotca_1_1xtp_1_1InactiveScreening.html#ae4d415687d32aab007318127cdb0ca93":[2,0,3,2,127,1],
-"classvotca_1_1xtp_1_1InactiveScreening.html#ae4d415687d32aab007318127cdb0ca93":[3,0,3,2,123,1],
-"classvotca_1_1xtp_1_1InactiveScreening.html#aee27da658e8f7a1cf9c459e2cc29401c":[2,0,3,2,127,9],
-"classvotca_1_1xtp_1_1InactiveScreening.html#aee27da658e8f7a1cf9c459e2cc29401c":[3,0,3,2,123,9]
+"classvotca_1_1xtp_1_1InactiveScreening.html#a43da42024c202b88fdbe7ee2516a3b1b":[3,0,3,2,123,4]
 };

@@ -1,5 +1,13 @@
 var NAVTREEINDEX35 =
 {
+"classvotca_1_1xtp_1_1GaussianPrimitive.html#a71b52911e2d559ce2c0b95be3a7e1a17":[2,0,3,2,35,4],
+"classvotca_1_1xtp_1_1GaussianPrimitive.html#a71b52911e2d559ce2c0b95be3a7e1a17":[3,0,3,2,31,4],
+"classvotca_1_1xtp_1_1GaussianPrimitive.html#a7fcbca1742b3b2853cdb5519b402920a":[2,0,3,2,35,3],
+"classvotca_1_1xtp_1_1GaussianPrimitive.html#a7fcbca1742b3b2853cdb5519b402920a":[3,0,3,2,31,3],
+"classvotca_1_1xtp_1_1GaussianPrimitive.html#aae25a7804eebf4a69d0e3268b84a3f54":[2,0,3,2,35,1],
+"classvotca_1_1xtp_1_1GaussianPrimitive.html#aae25a7804eebf4a69d0e3268b84a3f54":[3,0,3,2,31,1],
+"classvotca_1_1xtp_1_1GaussianPrimitive.html#af57cd04bdb8968531272c34ed6b7aa6f":[2,0,3,2,35,0],
+"classvotca_1_1xtp_1_1GaussianPrimitive.html#af57cd04bdb8968531272c34ed6b7aa6f":[3,0,3,2,31,0],
 "classvotca_1_1xtp_1_1GaussianQuadratureBase.html":[2,0,3,2,9],
 "classvotca_1_1xtp_1_1GaussianQuadratureBase.html":[3,0,3,2,5],
 "classvotca_1_1xtp_1_1GaussianQuadratureBase.html#a0ced855f6dcea6507ba7b383c6fc62bf":[2,0,3,2,9,12],
@@ -241,13 +249,5 @@ var NAVTREEINDEX35 =
 "classvotca_1_1xtp_1_1GridBoxAccumulator.html#ab9610138791bcd07fa016cf09f965549":[2,0,3,2,117,3],
 "classvotca_1_1xtp_1_1GridBoxAccumulator.html#ab9610138791bcd07fa016cf09f965549":[3,0,3,2,113,3],
 "classvotca_1_1xtp_1_1GridBoxAccumulator.html#ac99a236c901f309641ff9c30b56539fa":[2,0,3,2,117,1],
-"classvotca_1_1xtp_1_1GridBoxAccumulator.html#ac99a236c901f309641ff9c30b56539fa":[3,0,3,2,113,1],
-"classvotca_1_1xtp_1_1GridBoxAccumulator.html#acbe33c8a16ec749b4b25d13f1f4bb44d":[2,0,3,2,117,2],
-"classvotca_1_1xtp_1_1GridBoxAccumulator.html#acbe33c8a16ec749b4b25d13f1f4bb44d":[3,0,3,2,113,2],
-"classvotca_1_1xtp_1_1GridBoxAccumulator.html#af99dc7fff51c820ea662fd2064dbe8dd":[2,0,3,2,117,6],
-"classvotca_1_1xtp_1_1GridBoxAccumulator.html#af99dc7fff51c820ea662fd2064dbe8dd":[3,0,3,2,113,6],
-"classvotca_1_1xtp_1_1GridContainers.html":[2,0,3,2,114],
-"classvotca_1_1xtp_1_1GridContainers.html":[3,0,3,2,110],
-"classvotca_1_1xtp_1_1GridContainers.html#a6995718c0584c6100c961095763447c7":[2,0,3,2,114,3],
-"classvotca_1_1xtp_1_1GridContainers.html#a6995718c0584c6100c961095763447c7":[3,0,3,2,110,3]
+"classvotca_1_1xtp_1_1GridBoxAccumulator.html#ac99a236c901f309641ff9c30b56539fa":[3,0,3,2,113,1]
 };

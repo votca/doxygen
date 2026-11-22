@@ -1,5 +1,13 @@
 var NAVTREEINDEX32 =
 {
+"classvotca_1_1xtp_1_1ExponentialWaitingTime.html#ad4998f4062c0c2369d9933b5d03eea4a":[2,0,3,2,137,2],
+"classvotca_1_1xtp_1_1ExponentialWaitingTime.html#ad4998f4062c0c2369d9933b5d03eea4a":[3,0,3,2,133,2],
+"classvotca_1_1xtp_1_1ExponentialWaitingTime.html#ae0f8f17be5a0cf48aeb7410be8d28bf9":[2,0,3,2,137,3],
+"classvotca_1_1xtp_1_1ExponentialWaitingTime.html#ae0f8f17be5a0cf48aeb7410be8d28bf9":[3,0,3,2,133,3],
+"classvotca_1_1xtp_1_1ExtendedHuckelParameters.html":[2,0,3,2,105],
+"classvotca_1_1xtp_1_1ExtendedHuckelParameters.html":[3,0,3,2,101],
+"classvotca_1_1xtp_1_1ExtendedHuckelParameters.html#a3b2a828033c011aad7b9095f631a93a6":[2,0,3,2,105,1],
+"classvotca_1_1xtp_1_1ExtendedHuckelParameters.html#a3b2a828033c011aad7b9095f631a93a6":[3,0,3,2,101,1],
 "classvotca_1_1xtp_1_1ExtendedHuckelParameters.html#a49c9dac31e887d13cadb2d8f07c3befc":[2,0,3,2,105,5],
 "classvotca_1_1xtp_1_1ExtendedHuckelParameters.html#a49c9dac31e887d13cadb2d8f07c3befc":[3,0,3,2,101,5],
 "classvotca_1_1xtp_1_1ExtendedHuckelParameters.html#a4ad53db8466ada0fabe6553e4b970da5":[2,0,3,2,105,2],
@@ -241,13 +249,5 @@ var NAVTREEINDEX32 =
 "classvotca_1_1xtp_1_1GW.html#a74e8fd5fac4040a3fae6010472f8759b":[2,0,3,2,118,57],
 "classvotca_1_1xtp_1_1GW.html#a74e8fd5fac4040a3fae6010472f8759b":[3,0,3,2,114,57],
 "classvotca_1_1xtp_1_1GW.html#a75f9493456409f4939a8d14ad0cb24a5":[2,0,3,2,118,69],
-"classvotca_1_1xtp_1_1GW.html#a75f9493456409f4939a8d14ad0cb24a5":[3,0,3,2,114,69],
-"classvotca_1_1xtp_1_1GW.html#a7d69992709eab2a14dd2eaf13fa94ea4":[2,0,3,2,118,54],
-"classvotca_1_1xtp_1_1GW.html#a7d69992709eab2a14dd2eaf13fa94ea4":[3,0,3,2,114,54],
-"classvotca_1_1xtp_1_1GW.html#a7df1581016ef4a289d916f07cde0bd34":[2,0,3,2,118,3],
-"classvotca_1_1xtp_1_1GW.html#a7df1581016ef4a289d916f07cde0bd34":[3,0,3,2,114,3],
-"classvotca_1_1xtp_1_1GW.html#a7e1607a307985048c5d41952817e142b":[2,0,3,2,118,29],
-"classvotca_1_1xtp_1_1GW.html#a7e1607a307985048c5d41952817e142b":[3,0,3,2,114,29],
-"classvotca_1_1xtp_1_1GW.html#a8055ca357e8408eb54670c08ac4c6310":[2,0,3,2,118,37],
-"classvotca_1_1xtp_1_1GW.html#a8055ca357e8408eb54670c08ac4c6310":[3,0,3,2,114,37]
+"classvotca_1_1xtp_1_1GW.html#a75f9493456409f4939a8d14ad0cb24a5":[3,0,3,2,114,69]
 };

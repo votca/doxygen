@@ -1,6 +1,7 @@
 var structvotca_1_1xtp_1_1DFTEngine_1_1BSEGradientInput =
 [
     [ "cmax", "structvotca_1_1xtp_1_1DFTEngine_1_1BSEGradientInput.html#a40ded3bf4b4c502147028eb3f4688fc4", null ],
+    [ "density_only", "structvotca_1_1xtp_1_1DFTEngine_1_1BSEGradientInput.html#a89ee8e07f846b13c1e7c1ba20ed107f2", null ],
     [ "energies_bse", "structvotca_1_1xtp_1_1DFTEngine_1_1BSEGradientInput.html#a7b8ee8faac9e528fdad96c42f2023e26", null ],
     [ "energies_rpa", "structvotca_1_1xtp_1_1DFTEngine_1_1BSEGradientInput.html#a2b94b9b2f1755c61b54f1f9f618d1531", null ],
     [ "eta", "structvotca_1_1xtp_1_1DFTEngine_1_1BSEGradientInput.html#aa2899dbd5c537d6269b62cc8daab7843", null ],
