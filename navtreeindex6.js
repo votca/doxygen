@@ -1,5 +1,12 @@
 var NAVTREEINDEX6 =
 {
+"classvotca_1_1csg_1_1GMXTrajectoryReader.html#a7673275789f5f1d715fcf89357405fe1":[3,0,3,0,56,10],
+"classvotca_1_1csg_1_1GMXTrajectoryReader.html#a9549f645859fc7e01168c1d20c5a9bc9":[2,0,3,0,56,3],
+"classvotca_1_1csg_1_1GMXTrajectoryReader.html#a9549f645859fc7e01168c1d20c5a9bc9":[3,0,3,0,56,3],
+"classvotca_1_1csg_1_1GMXTrajectoryReader.html#a9a461ef3e33249c1d9e322575c453479":[2,0,3,0,56,11],
+"classvotca_1_1csg_1_1GMXTrajectoryReader.html#a9a461ef3e33249c1d9e322575c453479":[3,0,3,0,56,11],
+"classvotca_1_1csg_1_1GMXTrajectoryReader.html#a9ccc4dc65d4e826fcc049228394bfd47":[2,0,3,0,56,6],
+"classvotca_1_1csg_1_1GMXTrajectoryReader.html#a9ccc4dc65d4e826fcc049228394bfd47":[3,0,3,0,56,6],
 "classvotca_1_1csg_1_1GMXTrajectoryReader.html#aa4a94ff55d819d0e228f61e456bf2cec":[2,0,3,0,56,14],
 "classvotca_1_1csg_1_1GMXTrajectoryReader.html#aa4a94ff55d819d0e228f61e456bf2cec":[3,0,3,0,56,14],
 "classvotca_1_1csg_1_1GMXTrajectoryReader.html#aad8429eb7bd9345a9589155dbb4bb262":[2,0,3,0,56,4],
@@ -242,12 +249,5 @@ var NAVTREEINDEX6 =
 "classvotca_1_1csg_1_1IMCNBSearchHandler.html#a3b9cf913c2b88fa719ef0bb535434429":[3,0,3,0,47,5],
 "classvotca_1_1csg_1_1IMCNBSearchHandler.html#a5210599e3c1b81b4061314408807e283":[2,0,3,0,47,2],
 "classvotca_1_1csg_1_1IMCNBSearchHandler.html#a5210599e3c1b81b4061314408807e283":[3,0,3,0,47,2],
-"classvotca_1_1csg_1_1IMCNBSearchHandler.html#a56d921bc89041722aff37a5fc1a139ce":[2,0,3,0,47,9],
-"classvotca_1_1csg_1_1IMCNBSearchHandler.html#a56d921bc89041722aff37a5fc1a139ce":[3,0,3,0,47,9],
-"classvotca_1_1csg_1_1IMCNBSearchHandler.html#a60a7053d3c6890879991b112d0ca1d4c":[2,0,3,0,47,3],
-"classvotca_1_1csg_1_1IMCNBSearchHandler.html#a60a7053d3c6890879991b112d0ca1d4c":[3,0,3,0,47,3],
-"classvotca_1_1csg_1_1IMCNBSearchHandler.html#a6d6e4ee605c020a940448075c8cfb4af":[2,0,3,0,47,7],
-"classvotca_1_1csg_1_1IMCNBSearchHandler.html#a6d6e4ee605c020a940448075c8cfb4af":[3,0,3,0,47,7],
-"classvotca_1_1csg_1_1IMCNBSearchHandler.html#aae3c4a920bd141bd696fcd7fe0162f0f":[2,0,3,0,47,8],
-"classvotca_1_1csg_1_1IMCNBSearchHandler.html#aae3c4a920bd141bd696fcd7fe0162f0f":[3,0,3,0,47,8]
+"classvotca_1_1csg_1_1IMCNBSearchHandler.html#a56d921bc89041722aff37a5fc1a139ce":[2,0,3,0,47,9]
 };

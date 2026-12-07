@@ -11,6 +11,8 @@ var dir_5200b88b6423914a3bc5bdd3decc51e8 =
     [ "diabatization.cc", "diabatization_8cc.html", null ],
     [ "diabatization.h", "diabatization_8h.html", "diabatization_8h" ],
     [ "excitoncoupling.h", "excitoncoupling_8h.html", "excitoncoupling_8h" ],
+    [ "excitondipoles.cc", "excitondipoles_8cc.html", null ],
+    [ "excitondipoles.h", "excitondipoles_8h.html", "excitondipoles_8h" ],
     [ "gencube.cc", "gencube_8cc.html", null ],
     [ "gencube.h", "gencube_8h.html", "gencube_8h" ],
     [ "latticegen.cc", "latticegen_8cc.html", null ],

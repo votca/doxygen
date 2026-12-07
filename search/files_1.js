@@ -32,12 +32,15 @@ var searchData=
   ['bse_5foperator_5fuks_2ecc_29',['bse_operator_uks.cc',['../bse__operator__uks_8cc.html',1,'']]],
   ['bse_5foperator_5fuks_2eh_30',['bse_operator_uks.h',['../bse__operator__uks_8h.html',1,'']]],
   ['bse_5fpopulation_2eh_31',['bse_population.h',['../bse__population_8h.html',1,'']]],
-  ['bse_5fuks_2ecc_32',['bse_uks.cc',['../bse__uks_8cc.html',1,'']]],
-  ['bse_5fuks_2eh_33',['bse_uks.h',['../bse__uks_8h.html',1,'']]],
-  ['bsecoupling_2ecc_34',['bsecoupling.cc',['../bsecoupling_8cc.html',1,'']]],
-  ['bsecoupling_2eh_35',['bsecoupling.h',['../bsecoupling_8h.html',1,'']]],
-  ['bsegradient_2ecc_36',['bsegradient.cc',['../bsegradient_8cc.html',1,'']]],
-  ['bseoperator_5fbtda_2eh_37',['bseoperator_btda.h',['../bseoperator__btda_8h.html',1,'']]],
-  ['bulksimulation_2ecc_38',['bulksimulation.cc',['../bulksimulation_8cc.html',1,'']]],
-  ['bulksimulation_2eh_39',['bulksimulation.h',['../bulksimulation_8h.html',1,'']]]
+  ['bse_5fscreening_5fdensities_2ecc_32',['bse_screening_densities.cc',['../bse__screening__densities_8cc.html',1,'']]],
+  ['bse_5fscreening_5fdensities_2eh_33',['bse_screening_densities.h',['../bse__screening__densities_8h.html',1,'']]],
+  ['bse_5fuks_2ecc_34',['bse_uks.cc',['../bse__uks_8cc.html',1,'']]],
+  ['bse_5fuks_2eh_35',['bse_uks.h',['../bse__uks_8h.html',1,'']]],
+  ['bsecoupling_2ecc_36',['bsecoupling.cc',['../bsecoupling_8cc.html',1,'']]],
+  ['bsecoupling_2eh_37',['bsecoupling.h',['../bsecoupling_8h.html',1,'']]],
+  ['bsegradient_2ecc_38',['bsegradient.cc',['../bsegradient_8cc.html',1,'']]],
+  ['bsegradient_5fuks_2ecc_39',['bsegradient_uks.cc',['../bsegradient__uks_8cc.html',1,'']]],
+  ['bseoperator_5fbtda_2eh_40',['bseoperator_btda.h',['../bseoperator__btda_8h.html',1,'']]],
+  ['bulksimulation_2ecc_41',['bulksimulation.cc',['../bulksimulation_8cc.html',1,'']]],
+  ['bulksimulation_2eh_42',['bulksimulation.h',['../bulksimulation_8h.html',1,'']]]
 ];

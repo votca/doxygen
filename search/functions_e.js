@@ -56,7 +56,8 @@ var searchData=
   ['numofshells_53',['NumOfShells',['../classvotca_1_1xtp_1_1Element.html#a2a1273506f6701aad7714cfb6eb15f63',1,'votca::xtp::Element::NumOfShells()'],['../classvotca_1_1xtp_1_1ECPElement.html#ab5379ef582bde9e96d1eaedab03b9801',1,'votca::xtp::ECPElement::NumOfShells()']]],
   ['numparameters_54',['NumParameters',['../classvotca_1_1xtp_1_1ADIIS__costfunction.html#a144c53a8d0f47cc321e909ed94cad03d',1,'votca::xtp::ADIIS_costfunction::NumParameters()'],['../classvotca_1_1xtp_1_1Optimiser__costfunction.html#ac8c904d93da35bb286e80bf1d672b063',1,'votca::xtp::Optimiser_costfunction::NumParameters()']]],
   ['numrows_55',['numRows',['../classvotca_1_1xtp_1_1CptTable.html#ab644c748241806f009b2a60f3b78b7df',1,'votca::xtp::CptTable']]],
-  ['nx_56',['nx',['../classvotca_1_1xtp_1_1AOTransform.html#af733305eb495aace2aba1508ec7a0f29',1,'votca::xtp::AOTransform']]],
-  ['ny_57',['ny',['../classvotca_1_1xtp_1_1AOTransform.html#acf1ede1cdd89ee1996498440592d198e',1,'votca::xtp::AOTransform']]],
-  ['nz_58',['nz',['../classvotca_1_1xtp_1_1AOTransform.html#ad2537b7a33ccd603d147487167b9cea0',1,'votca::xtp::AOTransform']]]
+  ['numstates_56',['NumStates',['../classvotca_1_1xtp_1_1ExcitonTransitionDipoles.html#a9088e5fcea76a43be48ed59a3bd1222b',1,'votca::xtp::ExcitonTransitionDipoles']]],
+  ['nx_57',['nx',['../classvotca_1_1xtp_1_1AOTransform.html#af733305eb495aace2aba1508ec7a0f29',1,'votca::xtp::AOTransform']]],
+  ['ny_58',['ny',['../classvotca_1_1xtp_1_1AOTransform.html#acf1ede1cdd89ee1996498440592d198e',1,'votca::xtp::AOTransform']]],
+  ['nz_59',['nz',['../classvotca_1_1xtp_1_1AOTransform.html#ad2537b7a33ccd603d147487167b9cea0',1,'votca::xtp::AOTransform']]]
 ];

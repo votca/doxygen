@@ -1,0 +1,25 @@
+var structvotca_1_1xtp_1_1DFTEngine_1_1BSEGradientInputUKS =
+[
+    [ "cmax", "structvotca_1_1xtp_1_1DFTEngine_1_1BSEGradientInputUKS.html#ada1f53b98e9855cb2c45ef8a98332a91", null ],
+    [ "density_only", "structvotca_1_1xtp_1_1DFTEngine_1_1BSEGradientInputUKS.html#acf2ee3ef0063a75ffbcb5b5cce399ce0", null ],
+    [ "energies_bse", "structvotca_1_1xtp_1_1DFTEngine_1_1BSEGradientInputUKS.html#adb803d6ce35b8d4e94fd84ba6a87209c", null ],
+    [ "energies_rpa", "structvotca_1_1xtp_1_1DFTEngine_1_1BSEGradientInputUKS.html#a27f2ac55d3002af1b14b6c29474b0247", null ],
+    [ "eta", "structvotca_1_1xtp_1_1DFTEngine_1_1BSEGradientInputUKS.html#a4e1c29effc69567abdda90b7a585584a", null ],
+    [ "out_of_window_fit_fraction", "structvotca_1_1xtp_1_1DFTEngine_1_1BSEGradientInputUKS.html#adba1edc0c092d1c67858707b4ce0381d", null ],
+    [ "out_of_window_shift", "structvotca_1_1xtp_1_1DFTEngine_1_1BSEGradientInputUKS.html#a998c19a9d197c59f1679e4a043ec4578", null ],
+    [ "ppm_imag", "structvotca_1_1xtp_1_1DFTEngine_1_1BSEGradientInputUKS.html#ae09fe4911a9a08ddc55a85103a4e1c03", null ],
+    [ "qp_energies", "structvotca_1_1xtp_1_1DFTEngine_1_1BSEGradientInputUKS.html#a6be6028abd26286bfb6be7b073d6ac88", null ],
+    [ "qp_level", "structvotca_1_1xtp_1_1DFTEngine_1_1BSEGradientInputUKS.html#a099c8c0937470141f5e5e2f581597c98", null ],
+    [ "qp_response", "structvotca_1_1xtp_1_1DFTEngine_1_1BSEGradientInputUKS.html#a79de0949682642f61155ebf4f9ebb68d", null ],
+    [ "qp_selfconsistent", "structvotca_1_1xtp_1_1DFTEngine_1_1BSEGradientInputUKS.html#a7d669f4e416d83980bc06cd6245fd4b5", null ],
+    [ "qp_spin", "structvotca_1_1xtp_1_1DFTEngine_1_1BSEGradientInputUKS.html#a8a005340f2ee9900b9d5e17da359546e", null ],
+    [ "qpmax", "structvotca_1_1xtp_1_1DFTEngine_1_1BSEGradientInputUKS.html#a92a38d54083a0ca59a4429a2a916ea96", null ],
+    [ "qpmin", "structvotca_1_1xtp_1_1DFTEngine_1_1BSEGradientInputUKS.html#a2ab3804c8dfd30b15722070a7d828f6d", null ],
+    [ "rpamax", "structvotca_1_1xtp_1_1DFTEngine_1_1BSEGradientInputUKS.html#a0e4c3531f831ab911794c761e82b0ad0", null ],
+    [ "rpamin", "structvotca_1_1xtp_1_1DFTEngine_1_1BSEGradientInputUKS.html#a53ba544be03cc1148b13761e8e4b419a", null ],
+    [ "sigma_eta", "structvotca_1_1xtp_1_1DFTEngine_1_1BSEGradientInputUKS.html#a21a6417f6eaf52f22c33c9fa21c4b505", null ],
+    [ "sigma_integrator", "structvotca_1_1xtp_1_1DFTEngine_1_1BSEGradientInputUKS.html#aedef1bb7688ff34dbdb5f1d1673a1537", null ],
+    [ "vmin", "structvotca_1_1xtp_1_1DFTEngine_1_1BSEGradientInputUKS.html#a1a4e5b8eba3ac26407db18a5fc2ac905", null ],
+    [ "X", "structvotca_1_1xtp_1_1DFTEngine_1_1BSEGradientInputUKS.html#a587a1b27f6cc9baf13abcae790b79108", null ],
+    [ "Y", "structvotca_1_1xtp_1_1DFTEngine_1_1BSEGradientInputUKS.html#a7d14fb6f309578e6b0cbb2251955ec07", null ]
+];

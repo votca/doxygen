@@ -51,6 +51,7 @@ var dir_dc926f450391b6c725d23f976d3dbdae =
     [ "ewaldregistry.cc", "ewaldregistry_8cc.html", null ],
     [ "ewaldshapecorrection.cc", "ewaldshapecorrection_8cc.html", "ewaldshapecorrection_8cc" ],
     [ "excitonfollow.cc", "excitonfollow_8cc.html", "excitonfollow_8cc" ],
+    [ "excitontransitiondipoles.cc", "excitontransitiondipoles_8cc.html", null ],
     [ "fcddiabatization.cc", "fcddiabatization_8cc.html", null ],
     [ "fragmentsaturator.cc", "fragmentsaturator_8cc.html", null ],
     [ "GaussianQuadratureBase.cc", "GaussianQuadratureBase_8cc.html", null ],

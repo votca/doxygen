@@ -56,6 +56,6 @@ var searchData=
   ['trustregionfunction_53',['TrustRegionFunction',['../classvotca_1_1xtp_1_1TrustRegion_1_1TrustRegionFunction.html#adf29c9ef8ac205360bf540655e1d4123',1,'votca::xtp::TrustRegion::TrustRegionFunction']]],
   ['twocarriers_54',['TwoCarriers',['../classvotca_1_1xtp_1_1GraphRandomWalk.html#a10bee37d2fe1760adf0aa47c24435f70',1,'votca::xtp::GraphRandomWalk']]],
   ['txt_55',['TXT',['../namespacevotca_1_1tools.html#a296bb9044f3701d955398f898de6b816',1,'votca::tools']]],
-  ['type_56',['Type',['../classvotca_1_1xtp_1_1QMStateType.html#a00b18b72c87c9327e2b7847b5aca63fd',1,'votca::xtp::QMStateType::Type()'],['../classvotca_1_1xtp_1_1QMState.html#aa30e0b21e5dff10052e30077a8c0410d',1,'votca::xtp::QMState::Type()']]],
+  ['type_56',['Type',['../classvotca_1_1xtp_1_1ExcitonTransitionDipoles.html#ae9e32ea06d03c84b0b5d16b8d3d17f40',1,'votca::xtp::ExcitonTransitionDipoles::Type()'],['../classvotca_1_1xtp_1_1QMStateType.html#a00b18b72c87c9327e2b7847b5aca63fd',1,'votca::xtp::QMStateType::Type()'],['../classvotca_1_1xtp_1_1QMState.html#aa30e0b21e5dff10052e30077a8c0410d',1,'votca::xtp::QMState::Type()']]],
   ['type2maxorder_57',['Type2MaxOrder',['../classvotca_1_1xtp_1_1LebedevGrid.html#aca2a812c0306a6176e0b87da0bb4f2aa',1,'votca::xtp::LebedevGrid::Type2MaxOrder(const std::string &amp;element, const std::string &amp;type) const'],['../classvotca_1_1xtp_1_1LebedevGrid.html#af450f37602ca1cd63d8dfb745601e169',1,'votca::xtp::LebedevGrid::Type2MaxOrder(const std::map&lt; std::string, Index &gt; &amp;map, const std::string &amp;element) const']]]
 ];

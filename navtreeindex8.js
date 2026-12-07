@@ -1,5 +1,12 @@
 var NAVTREEINDEX8 =
 {
+"classvotca_1_1csg_1_1LAMMPSDumpReader.html#a3e6c9e8dab75870ff2dff2da0b369683":[3,0,3,0,62,12],
+"classvotca_1_1csg_1_1LAMMPSDumpReader.html#a3eec48c0c37af80417e6f6231fe96e31":[2,0,3,0,62,2],
+"classvotca_1_1csg_1_1LAMMPSDumpReader.html#a3eec48c0c37af80417e6f6231fe96e31":[3,0,3,0,62,2],
+"classvotca_1_1csg_1_1LAMMPSDumpReader.html#a4cb81d09f2f859076325b57a1323639c":[2,0,3,0,62,17],
+"classvotca_1_1csg_1_1LAMMPSDumpReader.html#a4cb81d09f2f859076325b57a1323639c":[3,0,3,0,62,17],
+"classvotca_1_1csg_1_1LAMMPSDumpReader.html#a544afe7f89c9c2ca7c6e50afa04f6aee":[2,0,3,0,62,6],
+"classvotca_1_1csg_1_1LAMMPSDumpReader.html#a544afe7f89c9c2ca7c6e50afa04f6aee":[3,0,3,0,62,6],
 "classvotca_1_1csg_1_1LAMMPSDumpReader.html#a56c2823af31efd694cd165080b3cbcb0":[2,0,3,0,62,8],
 "classvotca_1_1csg_1_1LAMMPSDumpReader.html#a56c2823af31efd694cd165080b3cbcb0":[3,0,3,0,62,8],
 "classvotca_1_1csg_1_1LAMMPSDumpReader.html#a782c49d80b0dbca2d9db80f7ac08445f":[2,0,3,0,62,19],
@@ -242,12 +249,5 @@ var NAVTREEINDEX8 =
 "classvotca_1_1csg_1_1NBListGrid.html#aab26bf00bdaf19198fd387268dc4f8b5":[3,0,3,0,25,10],
 "classvotca_1_1csg_1_1NBListGrid.html#ab82afbc4fa844ebaffc6bc83cbce4d5e":[2,0,3,0,25,5],
 "classvotca_1_1csg_1_1NBListGrid.html#ab82afbc4fa844ebaffc6bc83cbce4d5e":[3,0,3,0,25,5],
-"classvotca_1_1csg_1_1NBListGrid.html#ac242e66d2480abb97f4fbabea5eb5928":[2,0,3,0,25,1],
-"classvotca_1_1csg_1_1NBListGrid.html#ac242e66d2480abb97f4fbabea5eb5928":[3,0,3,0,25,1],
-"classvotca_1_1csg_1_1NBListGrid.html#ae8360356b683b26264904799030982cb":[2,0,3,0,25,9],
-"classvotca_1_1csg_1_1NBListGrid.html#ae8360356b683b26264904799030982cb":[3,0,3,0,25,9],
-"classvotca_1_1csg_1_1NBListGrid.html#af5e605679e8ec62c54b6822701214fb8":[2,0,3,0,25,2],
-"classvotca_1_1csg_1_1NBListGrid.html#af5e605679e8ec62c54b6822701214fb8":[3,0,3,0,25,2],
-"classvotca_1_1csg_1_1NBListGrid.html#afc9f24ce019ca0ba7eaf02e9f926e4f4":[2,0,3,0,25,4],
-"classvotca_1_1csg_1_1NBListGrid.html#afc9f24ce019ca0ba7eaf02e9f926e4f4":[3,0,3,0,25,4]
+"classvotca_1_1csg_1_1NBListGrid.html#ac242e66d2480abb97f4fbabea5eb5928":[2,0,3,0,25,1]
 };

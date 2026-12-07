@@ -1,5 +1,12 @@
 var NAVTREEINDEX13 =
 {
+"classvotca_1_1tools_1_1Calculator.html#ab0e5958ddc51c6fe656df8b264888b47":[3,0,3,1,5,7],
+"classvotca_1_1tools_1_1Calculator.html#af74bdbb67f2b5cb5d4679fee1f82724b":[2,0,3,1,10,3],
+"classvotca_1_1tools_1_1Calculator.html#af74bdbb67f2b5cb5d4679fee1f82724b":[3,0,3,1,5,3],
+"classvotca_1_1tools_1_1Calculator.html#af74e710b60dc657f7dad9b4cb3cee30b":[2,0,3,1,10,4],
+"classvotca_1_1tools_1_1Calculator.html#af74e710b60dc657f7dad9b4cb3cee30b":[3,0,3,1,5,4],
+"classvotca_1_1tools_1_1Color.html":[2,0,3,1,13],
+"classvotca_1_1tools_1_1Color.html":[3,0,3,1,8],
 "classvotca_1_1tools_1_1Color.html#a0309a4c5498ea343ed8b726a5edb59e5":[2,0,3,1,13,6],
 "classvotca_1_1tools_1_1Color.html#a0309a4c5498ea343ed8b726a5edb59e5":[3,0,3,1,8,6],
 "classvotca_1_1tools_1_1Color.html#a0657138acbc8d3e4c12ddd534277df7f":[2,0,3,1,13,9],
@@ -242,12 +249,5 @@ var NAVTREEINDEX13 =
 "classvotca_1_1tools_1_1Edge.html#a30cbeccb9354b9de5ed7d9784db8c243":[3,0,3,1,15,15],
 "classvotca_1_1tools_1_1Edge.html#a49ce00d37efb93ed399f67afb6023c4a":[2,0,3,1,20,11],
 "classvotca_1_1tools_1_1Edge.html#a49ce00d37efb93ed399f67afb6023c4a":[3,0,3,1,15,11],
-"classvotca_1_1tools_1_1Edge.html#a654416fe0c56955174022994c5e13db7":[2,0,3,1,20,8],
-"classvotca_1_1tools_1_1Edge.html#a654416fe0c56955174022994c5e13db7":[3,0,3,1,15,8],
-"classvotca_1_1tools_1_1Edge.html#a6d88faf3ad4166e2445dbeb6fd59b6ad":[2,0,3,1,20,13],
-"classvotca_1_1tools_1_1Edge.html#a6d88faf3ad4166e2445dbeb6fd59b6ad":[3,0,3,1,15,13],
-"classvotca_1_1tools_1_1Edge.html#a94ef4084253479afbbe403a1f1fed32e":[2,0,3,1,20,2],
-"classvotca_1_1tools_1_1Edge.html#a94ef4084253479afbbe403a1f1fed32e":[3,0,3,1,15,2],
-"classvotca_1_1tools_1_1Edge.html#aa67e1d77a5fa5ae8c4b50d204feb1c40":[2,0,3,1,20,12],
-"classvotca_1_1tools_1_1Edge.html#aa67e1d77a5fa5ae8c4b50d204feb1c40":[3,0,3,1,15,12]
+"classvotca_1_1tools_1_1Edge.html#a654416fe0c56955174022994c5e13db7":[2,0,3,1,20,8]
 };

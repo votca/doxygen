@@ -23,7 +23,7 @@ var searchData=
   ['diagpoleform_20',['DiagPoleForm',['../structvotca_1_1xtp_1_1Sigma__base_1_1DiagPoleForm.html',1,'votca::xtp::Sigma_base']]],
   ['diis_21',['DIIS',['../classvotca_1_1xtp_1_1DIIS.html',1,'votca::xtp']]],
   ['dipoledipoleinteraction_22',['DipoleDipoleInteraction',['../classvotca_1_1xtp_1_1DipoleDipoleInteraction.html',1,'votca::xtp']]],
-  ['directcaches_23',['DirectCaches',['../structvotca_1_1xtp_1_1BSE_1_1DirectCaches.html',1,'votca::xtp::BSE']]],
+  ['directcaches_23',['DirectCaches',['../structvotca_1_1xtp_1_1BSE_1_1DirectCaches.html',1,'votca::xtp::BSE::DirectCaches'],['../structvotca_1_1xtp_1_1BSE__UKS_1_1DirectCaches.html',1,'votca::xtp::BSE_UKS::DirectCaches']]],
   ['dlpolytopologyreader_24',['DLPOLYTopologyReader',['../classvotca_1_1csg_1_1DLPOLYTopologyReader.html',1,'votca::csg']]],
   ['dlpolytrajectoryreader_25',['DLPOLYTrajectoryReader',['../classvotca_1_1csg_1_1DLPOLYTrajectoryReader.html',1,'votca::csg']]],
   ['dlpolytrajectorywriter_26',['DLPOLYTrajectoryWriter',['../classvotca_1_1csg_1_1DLPOLYTrajectoryWriter.html',1,'votca::csg']]],

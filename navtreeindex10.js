@@ -1,5 +1,12 @@
 var NAVTREEINDEX10 =
 {
+"classvotca_1_1csg_1_1PairList.html#a056815a2ab0916954eb133c3dd58024c":[3,0,3,0,30,20],
+"classvotca_1_1csg_1_1PairList.html#a0ca173e9bb9852645ddf9d305be7cc21":[2,0,3,0,30,12],
+"classvotca_1_1csg_1_1PairList.html#a0ca173e9bb9852645ddf9d305be7cc21":[3,0,3,0,30,12],
+"classvotca_1_1csg_1_1PairList.html#a0ccda8ab3b3269326a325e3127ffe35b":[2,0,3,0,30,5],
+"classvotca_1_1csg_1_1PairList.html#a0ccda8ab3b3269326a325e3127ffe35b":[3,0,3,0,30,5],
+"classvotca_1_1csg_1_1PairList.html#a0ce372735a6cd3bacbe3cc9402d795a5":[2,0,3,0,30,13],
+"classvotca_1_1csg_1_1PairList.html#a0ce372735a6cd3bacbe3cc9402d795a5":[3,0,3,0,30,13],
 "classvotca_1_1csg_1_1PairList.html#a2834f08e91753a2a3bef31298889ae0d":[2,0,3,0,30,4],
 "classvotca_1_1csg_1_1PairList.html#a2834f08e91753a2a3bef31298889ae0d":[3,0,3,0,30,4],
 "classvotca_1_1csg_1_1PairList.html#a29203c8fc382ab9ea2042632e19711f4":[2,0,3,0,30,21],
@@ -242,12 +249,5 @@ var NAVTREEINDEX10 =
 "classvotca_1_1csg_1_1RDFCalculator_1_1Worker.html#af25cbdb0671a054adaed13f82ba96559":[3,0,3,0,48,3,7],
 "classvotca_1_1csg_1_1Residue.html":[2,0,3,0,36],
 "classvotca_1_1csg_1_1Residue.html":[3,0,3,0,36],
-"classvotca_1_1csg_1_1Residue.html#a29afc0d27d2e7e86c3be3f3d90f6ed3b":[2,0,3,0,36,0],
-"classvotca_1_1csg_1_1Residue.html#a29afc0d27d2e7e86c3be3f3d90f6ed3b":[3,0,3,0,36,0],
-"classvotca_1_1csg_1_1Residue.html#a35760135682514a3d1f16aa4b2bfe6a5":[2,0,3,0,36,4],
-"classvotca_1_1csg_1_1Residue.html#a35760135682514a3d1f16aa4b2bfe6a5":[3,0,3,0,36,4],
-"classvotca_1_1csg_1_1Residue.html#acd2b8699ab7559c0da687cd775e2c778":[2,0,3,0,36,3],
-"classvotca_1_1csg_1_1Residue.html#acd2b8699ab7559c0da687cd775e2c778":[3,0,3,0,36,3],
-"classvotca_1_1csg_1_1Residue.html#ad2426df5c9a87d3fde0719e11904e98c":[2,0,3,0,36,1],
-"classvotca_1_1csg_1_1Residue.html#ad2426df5c9a87d3fde0719e11904e98c":[3,0,3,0,36,1]
+"classvotca_1_1csg_1_1Residue.html#a29afc0d27d2e7e86c3be3f3d90f6ed3b":[2,0,3,0,36,0]
 };

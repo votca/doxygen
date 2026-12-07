@@ -1,5 +1,12 @@
 var NAVTREEINDEX5 =
 {
+"classvotca_1_1csg_1_1CsgApplication.html#a774928a8e1c490a9d254123acc3990fe":[3,0,3,0,12,1],
+"classvotca_1_1csg_1_1CsgApplication.html#a7cbd8a70593d394e94b120ec7c579b10":[2,0,3,0,12,21],
+"classvotca_1_1csg_1_1CsgApplication.html#a7cbd8a70593d394e94b120ec7c579b10":[3,0,3,0,12,21],
+"classvotca_1_1csg_1_1CsgApplication.html#a88bd79053a70d905b4cfe98684773259":[2,0,3,0,12,6],
+"classvotca_1_1csg_1_1CsgApplication.html#a88bd79053a70d905b4cfe98684773259":[3,0,3,0,12,6],
+"classvotca_1_1csg_1_1CsgApplication.html#a8f989564dc6162995872201c3e0311c4":[2,0,3,0,12,8],
+"classvotca_1_1csg_1_1CsgApplication.html#a8f989564dc6162995872201c3e0311c4":[3,0,3,0,12,8],
 "classvotca_1_1csg_1_1CsgApplication.html#a9341d2102eaacae09182fa3fa04376d4":[2,0,3,0,12,17],
 "classvotca_1_1csg_1_1CsgApplication.html#a9341d2102eaacae09182fa3fa04376d4":[3,0,3,0,12,17],
 "classvotca_1_1csg_1_1CsgApplication.html#aa852344da805c816de1d687c8a1456f1":[2,0,3,0,12,16],
@@ -242,12 +249,5 @@ var NAVTREEINDEX5 =
 "classvotca_1_1csg_1_1GMXTrajectoryReader.html":[3,0,3,0,56],
 "classvotca_1_1csg_1_1GMXTrajectoryReader.html#a4243f5133965e53aeed935cdc80600db":[2,0,3,0,56,2],
 "classvotca_1_1csg_1_1GMXTrajectoryReader.html#a4243f5133965e53aeed935cdc80600db":[3,0,3,0,56,2],
-"classvotca_1_1csg_1_1GMXTrajectoryReader.html#a7673275789f5f1d715fcf89357405fe1":[2,0,3,0,56,10],
-"classvotca_1_1csg_1_1GMXTrajectoryReader.html#a7673275789f5f1d715fcf89357405fe1":[3,0,3,0,56,10],
-"classvotca_1_1csg_1_1GMXTrajectoryReader.html#a9549f645859fc7e01168c1d20c5a9bc9":[2,0,3,0,56,3],
-"classvotca_1_1csg_1_1GMXTrajectoryReader.html#a9549f645859fc7e01168c1d20c5a9bc9":[3,0,3,0,56,3],
-"classvotca_1_1csg_1_1GMXTrajectoryReader.html#a9a461ef3e33249c1d9e322575c453479":[2,0,3,0,56,11],
-"classvotca_1_1csg_1_1GMXTrajectoryReader.html#a9a461ef3e33249c1d9e322575c453479":[3,0,3,0,56,11],
-"classvotca_1_1csg_1_1GMXTrajectoryReader.html#a9ccc4dc65d4e826fcc049228394bfd47":[2,0,3,0,56,6],
-"classvotca_1_1csg_1_1GMXTrajectoryReader.html#a9ccc4dc65d4e826fcc049228394bfd47":[3,0,3,0,56,6]
+"classvotca_1_1csg_1_1GMXTrajectoryReader.html#a7673275789f5f1d715fcf89357405fe1":[2,0,3,0,56,10]
 };

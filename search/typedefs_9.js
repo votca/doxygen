@@ -1,5 +1,4 @@
 var searchData=
 [
-  ['key_0',['Key',['../classvotca_1_1xtp_1_1EwaldRegistry.html#a2598dc079c4cfb741dc40b523be161c1',1,'votca::xtp::EwaldRegistry']]],
-  ['ksmode_1',['KSmode',['../classvotca_1_1xtp_1_1UKSConvergenceAcc.html#a0df74e0cfce287c0d5674d47d5b585cb',1,'votca::xtp::UKSConvergenceAcc']]]
+  ['job_0',['Job',['../classvotca_1_1xtp_1_1ParallelXJobCalc.html#a64e1352b6d25be8beae37a52cdd613d1',1,'votca::xtp::ParallelXJobCalc::Job'],['../classvotca_1_1xtp_1_1ProgObserver.html#a11cdcd022530ee405952a6553445aee9',1,'votca::xtp::ProgObserver::Job']]]
 ];

@@ -43,9 +43,11 @@ var searchData=
   ['exactpoles_40',['ExactPoles',['../structvotca_1_1xtp_1_1ExactPoles.html',1,'votca::xtp']]],
   ['exactresult_41',['ExactResult',['../structvotca_1_1xtp_1_1BulkSimulation_1_1ExactResult.html',1,'votca::xtp::BulkSimulation::ExactResult'],['../structvotca_1_1xtp_1_1LifetimeSimulation_1_1ExactResult.html',1,'votca::xtp::LifetimeSimulation::ExactResult']]],
   ['excitoncoupling_42',['ExcitonCoupling',['../classvotca_1_1xtp_1_1ExcitonCoupling.html',1,'votca::xtp']]],
-  ['exclusion_5ft_43',['exclusion_t',['../structvotca_1_1csg_1_1ExclusionList_1_1exclusion__t.html',1,'votca::csg::ExclusionList']]],
-  ['exclusionlist_44',['ExclusionList',['../classvotca_1_1csg_1_1ExclusionList.html',1,'votca::csg']]],
-  ['expectationvalues_45',['ExpectationValues',['../structvotca_1_1xtp_1_1BSE_1_1ExpectationValues.html',1,'votca::xtp::BSE::ExpectationValues'],['../structvotca_1_1xtp_1_1BSE__UKS_1_1ExpectationValues.html',1,'votca::xtp::BSE_UKS::ExpectationValues']]],
-  ['exponentialwaitingtime_46',['ExponentialWaitingTime',['../classvotca_1_1xtp_1_1ExponentialWaitingTime.html',1,'votca::xtp']]],
-  ['extendedhuckelparameters_47',['ExtendedHuckelParameters',['../classvotca_1_1xtp_1_1ExtendedHuckelParameters.html',1,'votca::xtp']]]
+  ['excitondipoles_43',['ExcitonDipoles',['../classvotca_1_1xtp_1_1ExcitonDipoles.html',1,'votca::xtp']]],
+  ['excitontransitiondipoles_44',['ExcitonTransitionDipoles',['../classvotca_1_1xtp_1_1ExcitonTransitionDipoles.html',1,'votca::xtp']]],
+  ['exclusion_5ft_45',['exclusion_t',['../structvotca_1_1csg_1_1ExclusionList_1_1exclusion__t.html',1,'votca::csg::ExclusionList']]],
+  ['exclusionlist_46',['ExclusionList',['../classvotca_1_1csg_1_1ExclusionList.html',1,'votca::csg']]],
+  ['expectationvalues_47',['ExpectationValues',['../structvotca_1_1xtp_1_1BSE_1_1ExpectationValues.html',1,'votca::xtp::BSE::ExpectationValues'],['../structvotca_1_1xtp_1_1BSE__UKS_1_1ExpectationValues.html',1,'votca::xtp::BSE_UKS::ExpectationValues']]],
+  ['exponentialwaitingtime_48',['ExponentialWaitingTime',['../classvotca_1_1xtp_1_1ExponentialWaitingTime.html',1,'votca::xtp']]],
+  ['extendedhuckelparameters_49',['ExtendedHuckelParameters',['../classvotca_1_1xtp_1_1ExtendedHuckelParameters.html',1,'votca::xtp']]]
 ];

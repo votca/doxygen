@@ -30,6 +30,7 @@ var classvotca_1_1xtp_1_1Sigma__base =
     [ "setKeepScreeningData", "classvotca_1_1xtp_1_1Sigma__base.html#ab2c03afd340655460a8977c92ec0f0bb", null ],
     [ "setPairContractionMemory", "classvotca_1_1xtp_1_1Sigma__base.html#a3ae87dd473a5f8792928bde180ed8592", null ],
     [ "setTimings", "classvotca_1_1xtp_1_1Sigma__base.html#a0f92e328d817a967946f08c01f829a5d", null ],
+    [ "SRGFromPoleForms", "classvotca_1_1xtp_1_1Sigma__base.html#a2beb3256ab451278206cbc2e58c02dd7", null ],
     [ "block_bytes_", "classvotca_1_1xtp_1_1Sigma__base.html#aa8119b3485f37bcc36e406b0b42bce03", null ],
     [ "chunk_bytes_", "classvotca_1_1xtp_1_1Sigma__base.html#a535fe7f1b343c6e51266cef9386d3382", null ],
     [ "diag_eval_counter_", "classvotca_1_1xtp_1_1Sigma__base.html#a2fb7958b1fc1220ab80af45ee382af28", null ],
