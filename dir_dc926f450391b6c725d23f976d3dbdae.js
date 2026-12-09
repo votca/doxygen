@@ -55,6 +55,7 @@ var dir_dc926f450391b6c725d23f976d3dbdae =
     [ "fcddiabatization.cc", "fcddiabatization_8cc.html", null ],
     [ "fragmentsaturator.cc", "fragmentsaturator_8cc.html", null ],
     [ "GaussianQuadratureBase.cc", "GaussianQuadratureBase_8cc.html", null ],
+    [ "gaussiansiteshells.h", "gaussiansiteshells_8h.html", "gaussiansiteshells_8h" ],
     [ "gaussianwriter.cc", "gaussianwriter_8cc.html", null ],
     [ "gmhdiabatization.cc", "gmhdiabatization_8cc.html", null ],
     [ "graphrandomwalk.cc", "graphrandomwalk_8cc.html", null ],

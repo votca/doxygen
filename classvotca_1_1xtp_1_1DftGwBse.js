@@ -8,6 +8,7 @@ var classvotca_1_1xtp_1_1DftGwBse =
     [ "ComputeRelaxedDensity", "classvotca_1_1xtp_1_1DftGwBse.html#ae7db482d774a98a71ffd7ae68e5f00ef", null ],
     [ "FollowState", "classvotca_1_1xtp_1_1DftGwBse.html#a9746d61c8ed0213734a9c1d64730eee8", null ],
     [ "Identify", "classvotca_1_1xtp_1_1DftGwBse.html#abac0d6f773696b1085bd45d475bca938", null ],
+    [ "LoadExternalSites", "classvotca_1_1xtp_1_1DftGwBse.html#a04d5ec5c4d6e8d928a93b9572856b2be", null ],
     [ "ParseLevels", "classvotca_1_1xtp_1_1DftGwBse.html#ab9a551c4c4796b285415e092fda1c1f9", null ],
     [ "ParseOptions", "classvotca_1_1xtp_1_1DftGwBse.html#a02470a01965cd8930bdd77ce79a060c0", null ],
     [ "Run", "classvotca_1_1xtp_1_1DftGwBse.html#a40e470b64438f5a830072eaa2747aa6a", null ],

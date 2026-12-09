@@ -216,6 +216,7 @@ Private Member Functions</h2></td></tr>
 <tr class="memitem:a76bcfe7fea8b7a99124b96711cc19caf" id="r_a76bcfe7fea8b7a99124b96711cc19caf"><td class="memItemLeft">Eigen::VectorXd&#160;</td><td class="memItemRight"><a class="el" href="#a76bcfe7fea8b7a99124b96711cc19caf">ReadInducedDipolesFromLastIteration</a> () const</td></tr>
 <tr class="memitem:a674ebfc12bc5a88485bbb16ac2c3af6d" id="r_a674ebfc12bc5a88485bbb16ac2c3af6d"><td class="memItemLeft">Eigen::VectorXd&#160;</td><td class="memItemRight"><a class="el" href="#a674ebfc12bc5a88485bbb16ac2c3af6d">CalcInducedDipolesViaPCG</a> (const Eigen::VectorXd &amp;initial_guess)</td></tr>
 <tr class="memitem:a0e2616b7e8bbe261adb5dd1a4d5cf710" id="r_a0e2616b7e8bbe261adb5dd1a4d5cf710"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#a0e2616b7e8bbe261adb5dd1a4d5cf710">WriteInducedDipolesToSegments</a> (const Eigen::VectorXd &amp;x)</td></tr>
+<tr class="memitem:a068e9821a711c707c101fd57b33f34df" id="r_a068e9821a711c707c101fd57b33f34df"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#a068e9821a711c707c101fd57b33f34df">LoadGuess</a> (const std::string &amp;filename)</td></tr>
 <tr class="memitem:a25824e1acafae0d6015bbe199bfba508" id="r_a25824e1acafae0d6015bbe199bfba508"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#a25824e1acafae0d6015bbe199bfba508">SetupChargeResponseSites</a> ()</td></tr>
 <tr class="memitem:a981edb46d24285452e2b4676a5879662" id="r_a981edb46d24285452e2b4676a5879662"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#a981edb46d24285452e2b4676a5879662">LogAndStoreEnergies</a> (<a class="el" href="classvotca_1_1xtp_1_1Energy__terms.html">Energy_terms</a> e_contrib)</td></tr>
 </table><table class="memberdecls">
@@ -228,6 +229,7 @@ Private Attributes</h2></td></tr>
 <tr class="memitem:a691e1bc3810e1eaaecff3bd89c3978d6" id="r_a691e1bc3810e1eaaecff3bd89c3978d6"><td class="memItemLeft">double&#160;</td><td class="memItemRight"><a class="el" href="#a691e1bc3810e1eaaecff3bd89c3978d6">exp_damp_</a> = 0.39</td></tr>
 <tr class="memitem:ac8476e0957e1cb9b0e4fc40a02de9b4c" id="r_ac8476e0957e1cb9b0e4fc40a02de9b4c"><td class="memItemLeft">double&#160;</td><td class="memItemRight"><a class="el" href="#ac8476e0957e1cb9b0e4fc40a02de9b4c">cr_width_</a> = 0.7 * <a class="el" href="namespacevotca_1_1tools_1_1conv.html#a5b8b61ab3a027e6cb419565bd73dea52">tools::conv::ang2bohr</a></td></tr>
 <tr class="memitem:abc6de6698f77370e7618d8fe6462c0f0" id="r_abc6de6698f77370e7618d8fe6462c0f0"><td class="memItemLeft">bool&#160;</td><td class="memItemRight"><a class="el" href="#abc6de6698f77370e7618d8fe6462c0f0">cr_thole_dipoles_</a> = false</td></tr>
+<tr class="memitem:a328a3506e865f9b32c2e8cd593f6b3e9" id="r_a328a3506e865f9b32c2e8cd593f6b3e9"><td class="memItemLeft">bool&#160;</td><td class="memItemRight"><a class="el" href="#a328a3506e865f9b32c2e8cd593f6b3e9">guess_loaded_</a> = false</td></tr>
 </table><table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 id="header-inherited" class="groupheader"><a id="inherited" name="inherited"></a>
 Additional Inherited Members</h2></td></tr>
@@ -303,7 +305,7 @@ Additional Inherited Members</h2></td></tr>
 
 <p>Implements <a class="el" href="classvotca_1_1xtp_1_1MMRegion.html#a95022b1258707f09f88e95f74514a4a5">votca::xtp::MMRegion&lt; PolarSegment &gt;</a>.</p>
 
-<p class="definition">Definition at line <a class="el" href="polarregion_8cc_source.html#l00177">177</a> of file <a class="el" href="polarregion_8cc_source.html">polarregion.cc</a>.</p>
+<p class="definition">Definition at line <a class="el" href="polarregion_8cc_source.html#l00253">253</a> of file <a class="el" href="polarregion_8cc_source.html">polarregion.cc</a>.</p>
 
 </div>
 </div>
@@ -330,7 +332,7 @@ Additional Inherited Members</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="polarregion_8cc_source.html#l00192">192</a> of file <a class="el" href="polarregion_8cc_source.html">polarregion.cc</a>.</p>
+<p class="definition">Definition at line <a class="el" href="polarregion_8cc_source.html#l00268">268</a> of file <a class="el" href="polarregion_8cc_source.html">polarregion.cc</a>.</p>
 
 </div>
 </div>
@@ -382,7 +384,7 @@ Additional Inherited Members</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="polarregion_8cc_source.html#l00230">230</a> of file <a class="el" href="polarregion_8cc_source.html">polarregion.cc</a>.</p>
+<p class="definition">Definition at line <a class="el" href="polarregion_8cc_source.html#l00306">306</a> of file <a class="el" href="polarregion_8cc_source.html">polarregion.cc</a>.</p>
 
 </div>
 </div>
@@ -409,7 +411,7 @@ Additional Inherited Members</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="polarregion_8cc_source.html#l00184">184</a> of file <a class="el" href="polarregion_8cc_source.html">polarregion.cc</a>.</p>
+<p class="definition">Definition at line <a class="el" href="polarregion_8cc_source.html#l00260">260</a> of file <a class="el" href="polarregion_8cc_source.html">polarregion.cc</a>.</p>
 
 </div>
 </div>
@@ -438,7 +440,7 @@ Additional Inherited Members</h2></td></tr>
 
 <p>Implements <a class="el" href="classvotca_1_1xtp_1_1MMRegion.html#af358754e9029308d02fb170ec57bbd55">votca::xtp::MMRegion&lt; PolarSegment &gt;</a>.</p>
 
-<p class="definition">Definition at line <a class="el" href="polarregion_8cc_source.html#l00090">90</a> of file <a class="el" href="polarregion_8cc_source.html">polarregion.cc</a>.</p>
+<p class="definition">Definition at line <a class="el" href="polarregion_8cc_source.html#l00166">166</a> of file <a class="el" href="polarregion_8cc_source.html">polarregion.cc</a>.</p>
 
 </div>
 </div>
@@ -550,7 +552,7 @@ Additional Inherited Members</h2></td></tr>
 
 <p>Implements <a class="el" href="classvotca_1_1xtp_1_1MMRegion.html#a5e715787ea87376ec2118d2936843fab">votca::xtp::MMRegion&lt; PolarSegment &gt;</a>.</p>
 
-<p class="definition">Definition at line <a class="el" href="polarregion_8cc_source.html#l00267">267</a> of file <a class="el" href="polarregion_8cc_source.html">polarregion.cc</a>.</p>
+<p class="definition">Definition at line <a class="el" href="polarregion_8cc_source.html#l00343">343</a> of file <a class="el" href="polarregion_8cc_source.html">polarregion.cc</a>.</p>
 
 </div>
 </div>
@@ -596,7 +598,7 @@ Additional Inherited Members</h2></td></tr>
       </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="polarregion_8cc_source.html#l00062">62</a> of file <a class="el" href="polarregion_8cc_source.html">polarregion.cc</a>.</p>
+<p class="definition">Definition at line <a class="el" href="polarregion_8cc_source.html#l00138">138</a> of file <a class="el" href="polarregion_8cc_source.html">polarregion.cc</a>.</p>
 
 </div>
 </div>
@@ -654,7 +656,7 @@ Additional Inherited Members</h2></td></tr>
 
 <p>Implements <a class="el" href="classvotca_1_1xtp_1_1MMRegion.html#a734398625d9df03dd846cceaacb7092d">votca::xtp::MMRegion&lt; PolarSegment &gt;</a>.</p>
 
-<p class="definition">Definition at line <a class="el" href="polarregion_8cc_source.html#l00040">40</a> of file <a class="el" href="polarregion_8cc_source.html">polarregion.cc</a>.</p>
+<p class="definition">Definition at line <a class="el" href="polarregion_8cc_source.html#l00043">43</a> of file <a class="el" href="polarregion_8cc_source.html">polarregion.cc</a>.</p>
 
 </div>
 </div>
@@ -683,7 +685,7 @@ Additional Inherited Members</h2></td></tr>
 
 <p>Implements <a class="el" href="classvotca_1_1xtp_1_1MMRegion.html#ab00f092c6ce7a4997c0489ba3f2939a0">votca::xtp::MMRegion&lt; PolarSegment &gt;</a>.</p>
 
-<p class="definition">Definition at line <a class="el" href="polarregion_8cc_source.html#l00446">446</a> of file <a class="el" href="polarregion_8cc_source.html">polarregion.cc</a>.</p>
+<p class="definition">Definition at line <a class="el" href="polarregion_8cc_source.html#l00522">522</a> of file <a class="el" href="polarregion_8cc_source.html">polarregion.cc</a>.</p>
 
 </div>
 </div>
@@ -712,7 +714,7 @@ Additional Inherited Members</h2></td></tr>
 
 <p>Implements <a class="el" href="classvotca_1_1xtp_1_1MMRegion.html#a162ddae5cbc2791355ec8f5202bdb37b">votca::xtp::MMRegion&lt; PolarSegment &gt;</a>.</p>
 
-<p class="definition">Definition at line <a class="el" href="polarregion_8cc_source.html#l00385">385</a> of file <a class="el" href="polarregion_8cc_source.html">polarregion.cc</a>.</p>
+<p class="definition">Definition at line <a class="el" href="polarregion_8cc_source.html#l00461">461</a> of file <a class="el" href="polarregion_8cc_source.html">polarregion.cc</a>.</p>
 
 </div>
 </div>
@@ -741,7 +743,7 @@ Additional Inherited Members</h2></td></tr>
 
 <p>Implements <a class="el" href="classvotca_1_1xtp_1_1MMRegion.html#aedb0ef06fd00e25abdc5679eb16421f6">votca::xtp::MMRegion&lt; PolarSegment &gt;</a>.</p>
 
-<p class="definition">Definition at line <a class="el" href="polarregion_8cc_source.html#l00380">380</a> of file <a class="el" href="polarregion_8cc_source.html">polarregion.cc</a>.</p>
+<p class="definition">Definition at line <a class="el" href="polarregion_8cc_source.html#l00456">456</a> of file <a class="el" href="polarregion_8cc_source.html">polarregion.cc</a>.</p>
 
 </div>
 </div>
@@ -770,7 +772,34 @@ Additional Inherited Members</h2></td></tr>
 
 <p>Implements <a class="el" href="classvotca_1_1xtp_1_1MMRegion.html#a750d811143971dd2b672825951b360b5">votca::xtp::MMRegion&lt; PolarSegment &gt;</a>.</p>
 
-<p class="definition">Definition at line <a class="el" href="polarregion_8cc_source.html#l00411">411</a> of file <a class="el" href="polarregion_8cc_source.html">polarregion.cc</a>.</p>
+<p class="definition">Definition at line <a class="el" href="polarregion_8cc_source.html#l00487">487</a> of file <a class="el" href="polarregion_8cc_source.html">polarregion.cc</a>.</p>
+
+</div>
+</div>
+<a id="a068e9821a711c707c101fd57b33f34df" name="a068e9821a711c707c101fd57b33f34df"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a068e9821a711c707c101fd57b33f34df">&#9670;&#160;</a></span>LoadGuess()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">void votca::xtp::PolarRegion::LoadGuess </td>
+          <td>(</td>
+          <td class="paramtype">const std::string &amp;</td>          <td class="paramname"><span class="paramname"><em>filename</em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel private">private</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p class="definition">Definition at line <a class="el" href="polarregion_8cc_source.html#l00077">77</a> of file <a class="el" href="polarregion_8cc_source.html">polarregion.cc</a>.</p>
 
 </div>
 </div>
@@ -797,7 +826,7 @@ Additional Inherited Members</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="polarregion_8cc_source.html#l00342">342</a> of file <a class="el" href="polarregion_8cc_source.html">polarregion.cc</a>.</p>
+<p class="definition">Definition at line <a class="el" href="polarregion_8cc_source.html#l00418">418</a> of file <a class="el" href="polarregion_8cc_source.html">polarregion.cc</a>.</p>
 
 </div>
 </div>
@@ -824,7 +853,7 @@ Additional Inherited Members</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="polarregion_8cc_source.html#l00128">128</a> of file <a class="el" href="polarregion_8cc_source.html">polarregion.cc</a>.</p>
+<p class="definition">Definition at line <a class="el" href="polarregion_8cc_source.html#l00204">204</a> of file <a class="el" href="polarregion_8cc_source.html">polarregion.cc</a>.</p>
 
 </div>
 </div>
@@ -851,7 +880,7 @@ Additional Inherited Members</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="polarregion_8cc_source.html#l00158">158</a> of file <a class="el" href="polarregion_8cc_source.html">polarregion.cc</a>.</p>
+<p class="definition">Definition at line <a class="el" href="polarregion_8cc_source.html#l00234">234</a> of file <a class="el" href="polarregion_8cc_source.html">polarregion.cc</a>.</p>
 
 </div>
 </div>
@@ -905,7 +934,7 @@ Additional Inherited Members</h2></td></tr>
 
 <p>Reimplemented from <a class="el" href="classvotca_1_1xtp_1_1MMRegion.html#a848d7fee15e9d58238b056cb11262c30">votca::xtp::MMRegion&lt; PolarSegment &gt;</a>.</p>
 
-<p class="definition">Definition at line <a class="el" href="polarregion_8cc_source.html#l00435">435</a> of file <a class="el" href="polarregion_8cc_source.html">polarregion.cc</a>.</p>
+<p class="definition">Definition at line <a class="el" href="polarregion_8cc_source.html#l00511">511</a> of file <a class="el" href="polarregion_8cc_source.html">polarregion.cc</a>.</p>
 
 </div>
 </div>
@@ -932,7 +961,7 @@ Additional Inherited Members</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="polarregion_8cc_source.html#l00206">206</a> of file <a class="el" href="polarregion_8cc_source.html">polarregion.cc</a>.</p>
+<p class="definition">Definition at line <a class="el" href="polarregion_8cc_source.html#l00282">282</a> of file <a class="el" href="polarregion_8cc_source.html">polarregion.cc</a>.</p>
 
 </div>
 </div>
@@ -961,7 +990,7 @@ Additional Inherited Members</h2></td></tr>
 
 <p>Implements <a class="el" href="classvotca_1_1xtp_1_1MMRegion.html#a2cace3c34a190f7c5d0e8c1b094c95d3">votca::xtp::MMRegion&lt; PolarSegment &gt;</a>.</p>
 
-<p class="definition">Definition at line <a class="el" href="polarregion_8cc_source.html#l00169">169</a> of file <a class="el" href="polarregion_8cc_source.html">polarregion.cc</a>.</p>
+<p class="definition">Definition at line <a class="el" href="polarregion_8cc_source.html#l00245">245</a> of file <a class="el" href="polarregion_8cc_source.html">polarregion.cc</a>.</p>
 
 </div>
 </div>
@@ -988,7 +1017,7 @@ Additional Inherited Members</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="polarregion_8cc_source.html#l00068">68</a> of file <a class="el" href="polarregion_8cc_source.html">polarregion.cc</a>.</p>
+<p class="definition">Definition at line <a class="el" href="polarregion_8cc_source.html#l00144">144</a> of file <a class="el" href="polarregion_8cc_source.html">polarregion.cc</a>.</p>
 
 </div>
 </div>
@@ -1015,7 +1044,7 @@ Additional Inherited Members</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="polarregion_8cc_source.html#l00108">108</a> of file <a class="el" href="polarregion_8cc_source.html">polarregion.cc</a>.</p>
+<p class="definition">Definition at line <a class="el" href="polarregion_8cc_source.html#l00184">184</a> of file <a class="el" href="polarregion_8cc_source.html">polarregion.cc</a>.</p>
 
 </div>
 </div>
@@ -1042,7 +1071,7 @@ Additional Inherited Members</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="polarregion_8cc_source.html#l00220">220</a> of file <a class="el" href="polarregion_8cc_source.html">polarregion.cc</a>.</p>
+<p class="definition">Definition at line <a class="el" href="polarregion_8cc_source.html#l00296">296</a> of file <a class="el" href="polarregion_8cc_source.html">polarregion.cc</a>.</p>
 
 </div>
 </div>
@@ -1071,7 +1100,7 @@ Additional Inherited Members</h2></td></tr>
 
 <p>Reimplemented from <a class="el" href="classvotca_1_1xtp_1_1MMRegion.html#a5d0d8f56d64f1e445db9784edb80bfd4">votca::xtp::MMRegion&lt; PolarSegment &gt;</a>.</p>
 
-<p class="definition">Definition at line <a class="el" href="polarregion_8cc_source.html#l00429">429</a> of file <a class="el" href="polarregion_8cc_source.html">polarregion.cc</a>.</p>
+<p class="definition">Definition at line <a class="el" href="polarregion_8cc_source.html#l00505">505</a> of file <a class="el" href="polarregion_8cc_source.html">polarregion.cc</a>.</p>
 
 </div>
 </div>
@@ -1217,6 +1246,30 @@ Additional Inherited Members</h2></td></tr>
 </div><div class="memdoc">
 
 <p class="definition">Definition at line <a class="el" href="polarregion_8h_source.html#l00104">104</a> of file <a class="el" href="polarregion_8h_source.html">polarregion.h</a>.</p>
+
+</div>
+</div>
+<a id="a328a3506e865f9b32c2e8cd593f6b3e9" name="a328a3506e865f9b32c2e8cd593f6b3e9"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a328a3506e865f9b32c2e8cd593f6b3e9">&#9670;&#160;</a></span>guess_loaded_</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">bool votca::xtp::PolarRegion::guess_loaded_ = false</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel private">private</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p class="definition">Definition at line <a class="el" href="polarregion_8h_source.html#l00111">111</a> of file <a class="el" href="polarregion_8h_source.html">polarregion.h</a>.</p>
 
 </div>
 </div>

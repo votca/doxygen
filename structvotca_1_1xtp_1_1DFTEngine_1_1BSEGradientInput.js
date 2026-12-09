@@ -14,6 +14,7 @@ var structvotca_1_1xtp_1_1DFTEngine_1_1BSEGradientInput =
     [ "qp_selfconsistent", "structvotca_1_1xtp_1_1DFTEngine_1_1BSEGradientInput.html#aeda8e80e2049a7d56dd6aebaa8e89af4", null ],
     [ "qpmax", "structvotca_1_1xtp_1_1DFTEngine_1_1BSEGradientInput.html#aad1292edcf21cecf394c6e28cbb512a6", null ],
     [ "qpmin", "structvotca_1_1xtp_1_1DFTEngine_1_1BSEGradientInput.html#a76dfb4c36d71d6919793387d5ddfd421", null ],
+    [ "reaction_shift_in_g", "structvotca_1_1xtp_1_1DFTEngine_1_1BSEGradientInput.html#a576b98bc2bd6b2ec79e5829734702c92", null ],
     [ "rpamax", "structvotca_1_1xtp_1_1DFTEngine_1_1BSEGradientInput.html#a7ace7e0c71011bbe033cd68fa7400195", null ],
     [ "rpamin", "structvotca_1_1xtp_1_1DFTEngine_1_1BSEGradientInput.html#a2872397ba4e4db313c51b5111c2de5c2", null ],
     [ "sigma_eta", "structvotca_1_1xtp_1_1DFTEngine_1_1BSEGradientInput.html#aabddea7e675c5fe7a45055812354d4e5", null ],

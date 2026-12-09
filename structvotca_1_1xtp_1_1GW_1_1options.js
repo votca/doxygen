@@ -37,6 +37,7 @@ var structvotca_1_1xtp_1_1GW_1_1options =
     [ "qsgw_sc_limit", "structvotca_1_1xtp_1_1GW_1_1options.html#a1d69ac6db34e7012f6e6d15401402409", null ],
     [ "qsgw_srg_s", "structvotca_1_1xtp_1_1GW_1_1options.html#a728ed2d341f7d32df862bd2c82a03026", null ],
     [ "quadrature_scheme", "structvotca_1_1xtp_1_1GW_1_1options.html#a973aac9d386ac7bd80104e1c9e260246", null ],
+    [ "reaction_shift_in_g", "structvotca_1_1xtp_1_1GW_1_1options.html#aa9c37997eb045ea04bacf8a592013003", null ],
     [ "reset_3c", "structvotca_1_1xtp_1_1GW_1_1options.html#ae936d4f1f8b67ed9e21777df128da41b", null ],
     [ "rpamax", "structvotca_1_1xtp_1_1GW_1_1options.html#a94c10b05e094dfc0bd70bcb6c2b1836a", null ],
     [ "rpamin", "structvotca_1_1xtp_1_1GW_1_1options.html#a2027aaec73a0c08495cd48639377dcfa", null ],

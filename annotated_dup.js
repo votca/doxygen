@@ -421,6 +421,7 @@ var annotated_dup =
         [ "Gauss_Legendre_Quadrature_Base", "classvotca_1_1xtp_1_1Gauss__Legendre__Quadrature__Base.html", "classvotca_1_1xtp_1_1Gauss__Legendre__Quadrature__Base" ],
         [ "Gauss_modified_Legendre_Quadrature", "classvotca_1_1xtp_1_1Gauss__modified__Legendre__Quadrature.html", "classvotca_1_1xtp_1_1Gauss__modified__Legendre__Quadrature" ],
         [ "Gauss_Legendre_Quadrature", "classvotca_1_1xtp_1_1Gauss__Legendre__Quadrature.html", "classvotca_1_1xtp_1_1Gauss__Legendre__Quadrature" ],
+        [ "GaussianSiteShells", "structvotca_1_1xtp_1_1GaussianSiteShells.html", "structvotca_1_1xtp_1_1GaussianSiteShells" ],
         [ "EQM", "classvotca_1_1xtp_1_1EQM.html", "classvotca_1_1xtp_1_1EQM" ],
         [ "IEXCITON", "classvotca_1_1xtp_1_1IEXCITON.html", "classvotca_1_1xtp_1_1IEXCITON" ],
         [ "IPodCoupling", "classvotca_1_1xtp_1_1IPodCoupling.html", "classvotca_1_1xtp_1_1IPodCoupling" ],

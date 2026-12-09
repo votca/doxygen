@@ -324,6 +324,7 @@ var hierarchy =
         [ "votca::xtp::Gauss_modified_Legendre_Quadrature", "classvotca_1_1xtp_1_1Gauss__modified__Legendre__Quadrature.html", null ]
       ] ]
     ] ],
+    [ "votca::xtp::GaussianSiteShells", "structvotca_1_1xtp_1_1GaussianSiteShells.html", null ],
     [ "votca::xtp::GaussianWriter", "classvotca_1_1xtp_1_1GaussianWriter.html", null ],
     [ "generic_product_impl_base", null, [
       [ "Eigen::internal::generic_product_impl< votca::xtp::DipoleDipoleInteraction, Vtype, DenseShape, DenseShape, GemvProduct >", "structEigen_1_1internal_1_1generic__product__impl_3_01votca_1_1xtp_1_1DipoleDipoleInteraction_00de97570f9381c4a05ef5b13b91bb2fcc.html", null ],

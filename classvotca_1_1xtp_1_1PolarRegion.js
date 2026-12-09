@@ -19,6 +19,7 @@ var classvotca_1_1xtp_1_1PolarRegion =
     [ "InteractwithPolarRegion", "classvotca_1_1xtp_1_1PolarRegion.html#aa14c5f8ecb8821cab008afaf72fd8dd3", null ],
     [ "InteractwithQMRegion", "classvotca_1_1xtp_1_1PolarRegion.html#a417c102e0e7bbeef335dfc41b82afef4", null ],
     [ "InteractwithStaticRegion", "classvotca_1_1xtp_1_1PolarRegion.html#aeee4af1c54177fa722dd15ca47eaa2ec", null ],
+    [ "LoadGuess", "classvotca_1_1xtp_1_1PolarRegion.html#a068e9821a711c707c101fd57b33f34df", null ],
     [ "LogAndStoreEnergies", "classvotca_1_1xtp_1_1PolarRegion.html#a981edb46d24285452e2b4676a5879662", null ],
     [ "PolarEnergy", "classvotca_1_1xtp_1_1PolarRegion.html#a56c48029d5bf3235f809189e8c9e11a8", null ],
     [ "PolarEnergy_extern", "classvotca_1_1xtp_1_1PolarRegion.html#af239966bf306223816b801af58658d33", null ],
@@ -36,5 +37,6 @@ var classvotca_1_1xtp_1_1PolarRegion =
     [ "deltaE_", "classvotca_1_1xtp_1_1PolarRegion.html#a6ae1297ea4dfcbcc3dce34f6b4f6f8e4", null ],
     [ "E_hist_", "classvotca_1_1xtp_1_1PolarRegion.html#a8bfcc736c0b1ce086617e3e87f83f4d8", null ],
     [ "exp_damp_", "classvotca_1_1xtp_1_1PolarRegion.html#a691e1bc3810e1eaaecff3bd89c3978d6", null ],
+    [ "guess_loaded_", "classvotca_1_1xtp_1_1PolarRegion.html#a328a3506e865f9b32c2e8cd593f6b3e9", null ],
     [ "max_iter_", "classvotca_1_1xtp_1_1PolarRegion.html#ab3fd41d878e2ef1cf2c1c9cb72861504", null ]
 ];

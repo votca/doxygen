@@ -36,10 +36,12 @@ var searchData=
   ['kmeanratiotolerance_33',['kMeanRatioTolerance',['../classvotca_1_1xtp_1_1ConvergenceAcc.html#a1500fbf6266e4f0519297b10d160bc51',1,'votca::xtp::ConvergenceAcc::kMeanRatioTolerance'],['../classvotca_1_1xtp_1_1UKSConvergenceAcc.html#adbca051f2ddca52c0013003df3644658',1,'votca::xtp::UKSConvergenceAcc::kMeanRatioTolerance']]],
   ['kmintrustradius_34',['kMinTrustRadius',['../classvotca_1_1xtp_1_1ConvergenceAcc.html#a5913af92c8ef71c53c352975a647323c',1,'votca::xtp::ConvergenceAcc::kMinTrustRadius'],['../classvotca_1_1xtp_1_1UKSConvergenceAcc.html#a38994ff87ee89cff621aaee536aa1886',1,'votca::xtp::UKSConvergenceAcc::kMinTrustRadius']]],
   ['kpointblock_35',['kPointBlock',['../classvotca_1_1xtp_1_1Vxc__Potential.html#a071d2b4d522556409d8c5835da67157b',1,'votca::xtp::Vxc_Potential']]],
-  ['kremovedshift_36',['kRemovedShift',['../classvotca_1_1xtp_1_1ConvergenceAcc.html#a2233408a0b79b195cb2d1582b8207458',1,'votca::xtp::ConvergenceAcc::kRemovedShift'],['../classvotca_1_1xtp_1_1UKSConvergenceAcc.html#af5877bcdefcfeea586484529aba617b3',1,'votca::xtp::UKSConvergenceAcc::kRemovedShift']]],
-  ['kresetcooldown_37',['kResetCooldown',['../classvotca_1_1xtp_1_1ConvergenceAcc.html#a97ea1b02beaf600c9322bb02ae51c2e4',1,'votca::xtp::ConvergenceAcc']]],
-  ['kselftranslationtol_38',['kSelfTranslationTol',['../classvotca_1_1xtp_1_1EwaldRealSpaceSum.html#ae0ad8fde4bc81c47cd42461285174824',1,'votca::xtp::EwaldRealSpaceSum']]],
-  ['ktrailingwindow_39',['kTrailingWindow',['../classvotca_1_1xtp_1_1ConvergenceAcc.html#a1f47a4524e4c29a543e8f21cf85060b0',1,'votca::xtp::ConvergenceAcc']]],
-  ['ktrailingwindowsize_40',['kTrailingWindowSize',['../classvotca_1_1xtp_1_1UKSConvergenceAcc.html#ad7d208f7cdab4c46d64f653c68af8f12',1,'votca::xtp::UKSConvergenceAcc']]],
-  ['kvectors_5f_41',['kvectors_',['../classvotca_1_1xtp_1_1EwaldReciprocalSpaceSum.html#a29e40eae25e33aa4a9cfb5214c5e2a27',1,'votca::xtp::EwaldReciprocalSpaceSum']]]
+  ['kpointwidth_36',['kPointWidth',['../classvotca_1_1xtp_1_1AOGaussianSites.html#a81ca2fc24ae76a2f8a078fbefcbc3b91',1,'votca::xtp::AOGaussianSites']]],
+  ['kquadrupolescale_37',['kQuadrupoleScale',['../structvotca_1_1xtp_1_1GaussianSiteShells.html#af433dd31a2072dcaf95e3a0b17b34d38',1,'votca::xtp::GaussianSiteShells']]],
+  ['kremovedshift_38',['kRemovedShift',['../classvotca_1_1xtp_1_1ConvergenceAcc.html#a2233408a0b79b195cb2d1582b8207458',1,'votca::xtp::ConvergenceAcc::kRemovedShift'],['../classvotca_1_1xtp_1_1UKSConvergenceAcc.html#af5877bcdefcfeea586484529aba617b3',1,'votca::xtp::UKSConvergenceAcc::kRemovedShift']]],
+  ['kresetcooldown_39',['kResetCooldown',['../classvotca_1_1xtp_1_1ConvergenceAcc.html#a97ea1b02beaf600c9322bb02ae51c2e4',1,'votca::xtp::ConvergenceAcc']]],
+  ['kselftranslationtol_40',['kSelfTranslationTol',['../classvotca_1_1xtp_1_1EwaldRealSpaceSum.html#ae0ad8fde4bc81c47cd42461285174824',1,'votca::xtp::EwaldRealSpaceSum']]],
+  ['ktrailingwindow_41',['kTrailingWindow',['../classvotca_1_1xtp_1_1ConvergenceAcc.html#a1f47a4524e4c29a543e8f21cf85060b0',1,'votca::xtp::ConvergenceAcc']]],
+  ['ktrailingwindowsize_42',['kTrailingWindowSize',['../classvotca_1_1xtp_1_1UKSConvergenceAcc.html#ad7d208f7cdab4c46d64f653c68af8f12',1,'votca::xtp::UKSConvergenceAcc']]],
+  ['kvectors_5f_43',['kvectors_',['../classvotca_1_1xtp_1_1EwaldReciprocalSpaceSum.html#a29e40eae25e33aa4a9cfb5214c5e2a27',1,'votca::xtp::EwaldReciprocalSpaceSum']]]
 ];
