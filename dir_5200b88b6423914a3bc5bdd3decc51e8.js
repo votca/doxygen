@@ -35,6 +35,8 @@ var dir_5200b88b6423914a3bc5bdd3decc51e8 =
     [ "partialcharges.h", "partialcharges_8h.html", "partialcharges_8h" ],
     [ "podcouplingtool.cc", "podcouplingtool_8cc.html", null ],
     [ "podcouplingtool.h", "podcouplingtool_8h.html", "podcouplingtool_8h" ],
+    [ "sigmamodels.cc", "sigmamodels_8cc.html", null ],
+    [ "sigmamodels.h", "sigmamodels_8h.html", "sigmamodels_8h" ],
     [ "spectrum.cc", "spectrum_8cc.html", null ],
     [ "spectrum.h", "spectrum_8h.html", "spectrum_8h" ]
 ];

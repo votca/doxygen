@@ -17,11 +17,12 @@ var searchData=
   ['splinederivativezero_14',['splineDerivativeZero',['../classvotca_1_1tools_1_1Spline.html#adaf3067dc9a25e1e02378d1b211a7b21a5cfc1e0fed791da51b3a251f615be358',1,'votca::tools::Spline']]],
   ['splinenormal_15',['splineNormal',['../classvotca_1_1tools_1_1Spline.html#adaf3067dc9a25e1e02378d1b211a7b21aac5fdf79ff8e65b78c992d621b070cbe',1,'votca::tools::Spline']]],
   ['splineperiodic_16',['splinePeriodic',['../classvotca_1_1tools_1_1Spline.html#adaf3067dc9a25e1e02378d1b211a7b21a95ad4a8a560453fc3097a04baa110348',1,'votca::tools::Spline']]],
-  ['static_17',['STATIC',['../classvotca_1_1csg_1_1H5MDTrajectoryReader.html#a1852124710d79eac338b8ea1b67e5225a02bfcff0a5a3029e5a7ee7107faebd96',1,'votca::csg::H5MDTrajectoryReader']]],
-  ['style_5fangle_5fbond_5fmolecule_18',['style_angle_bond_molecule',['../classvotca_1_1csg_1_1LAMMPSDataReader.html#ae76bccdc98b7781dec93aa2f174ad509acc816f649c0493090c4816b6dbc94486',1,'votca::csg::LAMMPSDataReader']]],
-  ['style_5fatomic_19',['style_atomic',['../classvotca_1_1csg_1_1LAMMPSDataReader.html#ae76bccdc98b7781dec93aa2f174ad509a1d5eb7e830610c02335439b7ec6de194',1,'votca::csg::LAMMPSDataReader']]],
-  ['style_5ffull_20',['style_full',['../classvotca_1_1csg_1_1LAMMPSDataReader.html#ae76bccdc98b7781dec93aa2f174ad509a22edbfbf09c5402beff7960cd2f89a15',1,'votca::csg::LAMMPSDataReader']]],
-  ['success_21',['success',['../classvotca_1_1xtp_1_1NewtonRapson.html#af3d3b1b029180a9d4aaa6bfeee3f0741a576fc1c2b12e5a37263ca38822839d9b',1,'votca::xtp::NewtonRapson']]],
-  ['symm_22',['SYMM',['../classvotca_1_1xtp_1_1DavidsonSolver.html#a41135fe9cee4cfc37775e3d65cd2c646a611bc763b0f7bb8bce79f0fef2521ed9',1,'votca::xtp::DavidsonSolver']]],
-  ['symmetry_23',['Symmetry',['../namespacevotca_1_1tools.html#a685d5f73c7d949c92b53510193cc89e1afaeacdf8be0084ad09cfc3c5f14e1175',1,'votca::tools']]]
+  ['standard_17',['standard',['../namespacevotca_1_1xtp.html#ac2345db26278ae31e92f70e6049b1826ac00f0c4675b91fb8b918e4079a0b1bac',1,'votca::xtp']]],
+  ['static_18',['STATIC',['../classvotca_1_1csg_1_1H5MDTrajectoryReader.html#a1852124710d79eac338b8ea1b67e5225a02bfcff0a5a3029e5a7ee7107faebd96',1,'votca::csg::H5MDTrajectoryReader']]],
+  ['style_5fangle_5fbond_5fmolecule_19',['style_angle_bond_molecule',['../classvotca_1_1csg_1_1LAMMPSDataReader.html#ae76bccdc98b7781dec93aa2f174ad509acc816f649c0493090c4816b6dbc94486',1,'votca::csg::LAMMPSDataReader']]],
+  ['style_5fatomic_20',['style_atomic',['../classvotca_1_1csg_1_1LAMMPSDataReader.html#ae76bccdc98b7781dec93aa2f174ad509a1d5eb7e830610c02335439b7ec6de194',1,'votca::csg::LAMMPSDataReader']]],
+  ['style_5ffull_21',['style_full',['../classvotca_1_1csg_1_1LAMMPSDataReader.html#ae76bccdc98b7781dec93aa2f174ad509a22edbfbf09c5402beff7960cd2f89a15',1,'votca::csg::LAMMPSDataReader']]],
+  ['success_22',['success',['../classvotca_1_1xtp_1_1NewtonRapson.html#af3d3b1b029180a9d4aaa6bfeee3f0741a576fc1c2b12e5a37263ca38822839d9b',1,'votca::xtp::NewtonRapson']]],
+  ['symm_23',['SYMM',['../classvotca_1_1xtp_1_1DavidsonSolver.html#a41135fe9cee4cfc37775e3d65cd2c646a611bc763b0f7bb8bce79f0fef2521ed9',1,'votca::xtp::DavidsonSolver']]],
+  ['symmetry_24',['Symmetry',['../namespacevotca_1_1tools.html#a685d5f73c7d949c92b53510193cc89e1afaeacdf8be0084ad09cfc3c5f14e1175',1,'votca::tools']]]
 ];

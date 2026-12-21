@@ -13,10 +13,12 @@ var dir_424ef99ed33494391ca261a22d2bab93 =
     [ "gwbseengine.cc", "gwbseengine_8cc.html", null ],
     [ "inactivescreening.cc", "inactivescreening_8cc.html", null ],
     [ "ppm.cc", "ppm_8cc.html", null ],
+    [ "projected_rpa.cc", "projected__rpa_8cc.html", "projected__rpa_8cc" ],
     [ "rpa.cc", "rpa_8cc.html", null ],
     [ "rpa_uks.cc", "rpa__uks_8cc.html", null ],
     [ "screening_kernels.cc", "screening__kernels_8cc.html", "screening__kernels_8cc" ],
     [ "sigma_base.cc", "sigma__base_8cc.html", "sigma__base_8cc" ],
     [ "sigma_base_uks.cc", "sigma__base__uks_8cc.html", null ],
-    [ "sigma_dump.cc", "sigma__dump_8cc.html", "sigma__dump_8cc" ]
+    [ "sigma_dump.cc", "sigma__dump_8cc.html", "sigma__dump_8cc" ],
+    [ "stieltjes_fit.cc", "stieltjes__fit_8cc.html", "stieltjes__fit_8cc" ]
 ];

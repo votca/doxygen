@@ -14,5 +14,6 @@ var searchData=
   ['networkfit_11',['NetworkFit',['../classvotca_1_1xtp_1_1NetworkFit.html',1,'votca::xtp']]],
   ['networkgen_12',['NetworkGen',['../classvotca_1_1xtp_1_1NetworkGen.html',1,'votca::xtp']]],
   ['newtonrapson_13',['NewtonRapson',['../classvotca_1_1xtp_1_1NewtonRapson.html',1,'votca::xtp']]],
-  ['normalgenerator_14',['NormalGenerator',['../classvotca_1_1xtp_1_1LatticeModel_1_1NormalGenerator.html',1,'votca::xtp::LatticeModel']]]
+  ['normalgenerator_14',['NormalGenerator',['../classvotca_1_1xtp_1_1LatticeModel_1_1NormalGenerator.html',1,'votca::xtp::LatticeModel']]],
+  ['ntochannel_15',['NTOChannel',['../structvotca_1_1xtp_1_1NTOChannel.html',1,'votca::xtp']]]
 ];

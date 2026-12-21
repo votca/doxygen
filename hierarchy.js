@@ -155,6 +155,7 @@ var hierarchy =
         [ "votca::xtp::Orb2Mol", "classvotca_1_1xtp_1_1Orb2Mol.html", null ],
         [ "votca::xtp::Partialcharges", "classvotca_1_1xtp_1_1Partialcharges.html", null ],
         [ "votca::xtp::PodCouplingTool", "classvotca_1_1xtp_1_1PodCouplingTool.html", null ],
+        [ "votca::xtp::SigmaModels", "classvotca_1_1xtp_1_1SigmaModels.html", null ],
         [ "votca::xtp::Spectrum", "classvotca_1_1xtp_1_1Spectrum.html", null ]
       ] ]
     ] ],
@@ -423,10 +424,12 @@ var hierarchy =
     [ "votca::xtp::EulerMaclaurinGrid::min_exp", "structvotca_1_1xtp_1_1EulerMaclaurinGrid_1_1min__exp.html", null ],
     [ "votca::xtp::QMPackage::MinimalMMCharge", "structvotca_1_1xtp_1_1QMPackage_1_1MinimalMMCharge.html", null ],
     [ "votca::xtp::ModelRandom", "classvotca_1_1xtp_1_1ModelRandom.html", null ],
+    [ "votca::xtp::stieltjes_fit::ModePoles", "structvotca_1_1xtp_1_1stieltjes__fit_1_1ModePoles.html", null ],
     [ "votca::xtp::Molden", "classvotca_1_1xtp_1_1Molden.html", null ],
     [ "votca::csg::Molecule", "classvotca_1_1csg_1_1Molecule.html", null ],
     [ "votca::csg::MoleculeItem", "classvotca_1_1csg_1_1MoleculeItem.html", null ],
     [ "votca::xtp::EwaldShapeCorrection::Moments", "structvotca_1_1xtp_1_1EwaldShapeCorrection_1_1Moments.html", null ],
+    [ "votca::xtp::MOSymmetry", "classvotca_1_1xtp_1_1MOSymmetry.html", null ],
     [ "votca::csg::MotifDeconstructor_", "classvotca_1_1csg_1_1MotifDeconstructor__.html", null ],
     [ "votca::tools::Mutex", "classvotca_1_1tools_1_1Mutex.html", null ],
     [ "votca::tools::Name", "classvotca_1_1tools_1_1Name.html", null ],
@@ -436,6 +439,7 @@ var hierarchy =
     [ "votca::csg::NematicOrder", "classvotca_1_1csg_1_1NematicOrder.html", null ],
     [ "votca::xtp::NewtonRapson&lt; Func &gt;", "classvotca_1_1xtp_1_1NewtonRapson.html", null ],
     [ "votca::xtp::LatticeModel::NormalGenerator", "classvotca_1_1xtp_1_1LatticeModel_1_1NormalGenerator.html", null ],
+    [ "votca::xtp::NTOChannel", "structvotca_1_1xtp_1_1NTOChannel.html", null ],
     [ "votca::tools::ObjectFactory&lt; key_t, T, args_t &gt;", "classvotca_1_1tools_1_1ObjectFactory.html", null ],
     [ "votca::tools::ObjectFactory&lt; std::string, GaussianQuadratureBase &gt;", "classvotca_1_1tools_1_1ObjectFactory.html", [
       [ "votca::xtp::QuadratureFactory", "classvotca_1_1xtp_1_1QuadratureFactory.html", null ]
@@ -519,6 +523,7 @@ var hierarchy =
     [ "votca::xtp::PotentialIO", "classvotca_1_1xtp_1_1PotentialIO.html", null ],
     [ "votca::xtp::PPM", "classvotca_1_1xtp_1_1PPM.html", null ],
     [ "votca::xtp::ProgObserver&lt; JobContainer &gt;", "classvotca_1_1xtp_1_1ProgObserver.html", null ],
+    [ "votca::xtp::ProjectedRPASolution", "structvotca_1_1xtp_1_1ProjectedRPASolution.html", null ],
     [ "votca::xtp::DavidsonSolver::ProjectedSpace", "structvotca_1_1xtp_1_1DavidsonSolver_1_1ProjectedSpace.html", null ],
     [ "votca::tools::Property", "classvotca_1_1tools_1_1Property.html", null ],
     [ "votca::tools::PropertyIOManipulator", "classvotca_1_1tools_1_1PropertyIOManipulator.html", null ],
@@ -535,6 +540,7 @@ var hierarchy =
     [ "votca::xtp::QMStateType", "classvotca_1_1xtp_1_1QMStateType.html", null ],
     [ "votca::xtp::GW::QPFunc", "classvotca_1_1xtp_1_1GW_1_1QPFunc.html", null ],
     [ "votca::xtp::GW_UKS::QPFunc", "classvotca_1_1xtp_1_1GW__UKS_1_1QPFunc.html", null ],
+    [ "votca::xtp::GW::QSGWDumpState", "structvotca_1_1xtp_1_1GW_1_1QSGWDumpState.html", null ],
     [ "votca::xtp::GridContainers::radial_grid", "structvotca_1_1xtp_1_1GridContainers_1_1radial__grid.html", null ],
     [ "votca::tools::Random", "classvotca_1_1tools_1_1Random.html", null ],
     [ "votca::tools::RangeParser", "classvotca_1_1tools_1_1RangeParser.html", null ],
@@ -599,10 +605,14 @@ var hierarchy =
     [ "votca::xtp::ToFSimulation::Settings", "structvotca_1_1xtp_1_1ToFSimulation_1_1Settings.html", null ],
     [ "votca::xtp::TrapFinder::Settings", "structvotca_1_1xtp_1_1TrapFinder_1_1Settings.html", null ],
     [ "votca::xtp::Shell", "classvotca_1_1xtp_1_1Shell.html", null ],
+    [ "votca::xtp::MOSymmetry::ShellImage", "structvotca_1_1xtp_1_1MOSymmetry_1_1ShellImage.html", null ],
     [ "votca::xtp::Sigma_base", "classvotca_1_1xtp_1_1Sigma__base.html", [
       [ "votca::xtp::Sigma_CDA", "classvotca_1_1xtp_1_1Sigma__CDA.html", null ],
-      [ "votca::xtp::Sigma_Exact", "classvotca_1_1xtp_1_1Sigma__Exact.html", null ],
-      [ "votca::xtp::Sigma_PPM", "classvotca_1_1xtp_1_1Sigma__PPM.html", null ]
+      [ "votca::xtp::Sigma_Exact", "classvotca_1_1xtp_1_1Sigma__Exact.html", [
+        [ "votca::xtp::Sigma_PRPA", "classvotca_1_1xtp_1_1Sigma__PRPA.html", null ]
+      ] ],
+      [ "votca::xtp::Sigma_PPM", "classvotca_1_1xtp_1_1Sigma__PPM.html", null ],
+      [ "votca::xtp::Sigma_PPMK", "classvotca_1_1xtp_1_1Sigma__PPMK.html", null ]
     ] ],
     [ "votca::xtp::Sigma_base_UKS", "classvotca_1_1xtp_1_1Sigma__base__UKS.html", [
       [ "votca::xtp::Sigma_CDA_UKS", "classvotca_1_1xtp_1_1Sigma__CDA__UKS.html", null ],
@@ -740,6 +750,7 @@ var hierarchy =
     ] ],
     [ "votca::tools::internal::type&lt; T &gt;", "structvotca_1_1tools_1_1internal_1_1type.html", null ],
     [ "votca::xtp::UKSConvergenceAcc", "classvotca_1_1xtp_1_1UKSConvergenceAcc.html", null ],
+    [ "votca::xtp::DFTEngine::UKSStability", "structvotca_1_1xtp_1_1DFTEngine_1_1UKSStability.html", null ],
     [ "votca::tools::UnitConverter", "classvotca_1_1tools_1_1UnitConverter.html", null ],
     [ "votca::xtp::vc2index", "classvotca_1_1xtp_1_1vc2index.html", null ],
     [ "std::vector&lt; T &gt;", null, [

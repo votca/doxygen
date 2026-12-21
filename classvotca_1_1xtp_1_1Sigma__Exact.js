@@ -13,6 +13,7 @@ var classvotca_1_1xtp_1_1Sigma__Exact =
     [ "Residues", "classvotca_1_1xtp_1_1Sigma__Exact.html#a9fd9188efd003cb20c86427f5008dd60", null ],
     [ "ScreeningDump", "classvotca_1_1xtp_1_1Sigma__Exact.html#a5405bdcc31d208d95fde0276b129dfd9", null ],
     [ "ScreeningModes", "classvotca_1_1xtp_1_1Sigma__Exact.html#a81ab1e51619ef34fb9838e5dd2f226c1", null ],
+    [ "SolveRPA", "classvotca_1_1xtp_1_1Sigma__Exact.html#ad6ebb57b73ca6bdd4b7e387a1db5f892", null ],
     [ "modes_", "classvotca_1_1xtp_1_1Sigma__Exact.html#aeee6d0481d487bc7b4e35f3bdd43ee84", null ],
     [ "residues_", "classvotca_1_1xtp_1_1Sigma__Exact.html#a5faf7db1b1672f38b774b8e9b2addfb3", null ],
     [ "rpa_omegas_", "classvotca_1_1xtp_1_1Sigma__Exact.html#aeb5792b5f6fb95d0958e599b49c1127f", null ],

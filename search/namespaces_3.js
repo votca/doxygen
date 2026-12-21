@@ -18,5 +18,6 @@ var searchData=
   ['votca_3a_3axtp_3a_3aexact_5fpole_5fsums_15',['exact_pole_sums',['../namespacevotca_1_1xtp_1_1exact__pole__sums.html',1,'votca::xtp']]],
   ['votca_3a_3axtp_3a_3aopenmp_16',['OPENMP',['../namespacevotca_1_1xtp_1_1OPENMP.html',1,'votca::xtp']]],
   ['votca_3a_3axtp_3a_3aqp_5fsolver_17',['qp_solver',['../namespacevotca_1_1xtp_1_1qp__solver.html',1,'votca::xtp']]],
-  ['votca_3a_3axtp_3a_3atrah_18',['trah',['../namespacevotca_1_1xtp_1_1trah.html',1,'votca::xtp']]]
+  ['votca_3a_3axtp_3a_3astieltjes_5ffit_18',['stieltjes_fit',['../namespacevotca_1_1xtp_1_1stieltjes__fit.html',1,'votca::xtp']]],
+  ['votca_3a_3axtp_3a_3atrah_19',['trah',['../namespacevotca_1_1xtp_1_1trah.html',1,'votca::xtp']]]
 ];

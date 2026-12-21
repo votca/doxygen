@@ -7,6 +7,7 @@ var classvotca_1_1xtp_1_1Mol2Orb =
     [ "Run", "classvotca_1_1xtp_1_1Mol2Orb.html#a28ce0a78eb5c902d18e415c2017d6af7", null ],
     [ "aux_basisset_name_", "classvotca_1_1xtp_1_1Mol2Orb.html#aa3efc5d07de4429eef518dbad73dec6c", null ],
     [ "basisset_name_", "classvotca_1_1xtp_1_1Mol2Orb.html#a6213285b8441bcf203c31c59bd97414a", null ],
+    [ "convention_", "classvotca_1_1xtp_1_1Mol2Orb.html#a1b2d0eae878f53207e586dc399969cf5", null ],
     [ "log_", "classvotca_1_1xtp_1_1Mol2Orb.html#abfbe70f7d787351cdd18ee01d49653b3", null ],
     [ "moldenfile_", "classvotca_1_1xtp_1_1Mol2Orb.html#a9838bf85293a74c02e98a793928a9d38", null ],
     [ "orbfile_", "classvotca_1_1xtp_1_1Mol2Orb.html#aba73ebbe3ae40244ee42146b2b8654fd", null ]

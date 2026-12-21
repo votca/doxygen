@@ -36,8 +36,9 @@ var searchData=
   ['progobserver_33',['ProgObserver',['../classvotca_1_1xtp_1_1ProgObserver.html',1,'votca::xtp']]],
   ['progobserver_3c_20std_3a_3avector_3c_20votca_3a_3axtp_3a_3ajob_20_3e_20_3e_34',['ProgObserver&lt; std::vector&lt; votca::xtp::Job &gt; &gt;',['../classvotca_1_1xtp_1_1ProgObserver.html',1,'votca::xtp']]],
   ['progobserver_3c_20std_3a_3avector_3c_20xtp_3a_3ajob_20_3e_20_3e_35',['ProgObserver&lt; std::vector&lt; xtp::Job &gt; &gt;',['../classvotca_1_1xtp_1_1ProgObserver.html',1,'votca::xtp']]],
-  ['projectedspace_36',['ProjectedSpace',['../structvotca_1_1xtp_1_1DavidsonSolver_1_1ProjectedSpace.html',1,'votca::xtp::DavidsonSolver']]],
-  ['property_37',['Property',['../classvotca_1_1tools_1_1Property.html',1,'votca::tools']]],
-  ['propertyiomanipulator_38',['PropertyIOManipulator',['../classvotca_1_1tools_1_1PropertyIOManipulator.html',1,'votca::tools']]],
-  ['pulse_39',['Pulse',['../structvotca_1_1xtp_1_1KMCEngine_1_1Pulse.html',1,'votca::xtp::KMCEngine']]]
+  ['projectedrpasolution_36',['ProjectedRPASolution',['../structvotca_1_1xtp_1_1ProjectedRPASolution.html',1,'votca::xtp']]],
+  ['projectedspace_37',['ProjectedSpace',['../structvotca_1_1xtp_1_1DavidsonSolver_1_1ProjectedSpace.html',1,'votca::xtp::DavidsonSolver']]],
+  ['property_38',['Property',['../classvotca_1_1tools_1_1Property.html',1,'votca::tools']]],
+  ['propertyiomanipulator_39',['PropertyIOManipulator',['../classvotca_1_1tools_1_1PropertyIOManipulator.html',1,'votca::tools']]],
+  ['pulse_40',['Pulse',['../structvotca_1_1xtp_1_1KMCEngine_1_1Pulse.html',1,'votca::xtp::KMCEngine']]]
 ];

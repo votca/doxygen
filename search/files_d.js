@@ -20,5 +20,7 @@ var searchData=
   ['networkfit_2eh_17',['networkfit.h',['../networkfit_8h.html',1,'']]],
   ['networkgen_2ecc_18',['networkgen.cc',['../networkgen_8cc.html',1,'']]],
   ['networkgen_2eh_19',['networkgen.h',['../networkgen_8h.html',1,'']]],
-  ['newton_5frapson_2eh_20',['newton_rapson.h',['../newton__rapson_8h.html',1,'']]]
+  ['newton_5frapson_2eh_20',['newton_rapson.h',['../newton__rapson_8h.html',1,'']]],
+  ['nto_2ecc_21',['nto.cc',['../nto_8cc.html',1,'']]],
+  ['nto_2eh_22',['nto.h',['../nto_8h.html',1,'']]]
 ];

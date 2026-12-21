@@ -11,6 +11,7 @@ var classvotca_1_1xtp_1_1RPA =
     [ "configure", "classvotca_1_1xtp_1_1RPA.html#aa162166bd1101daa5c25cf77388f888f", null ],
     [ "Diagonalize_H2p", "classvotca_1_1xtp_1_1RPA.html#aceda4f909464f3952e03653de0ec964c", null ],
     [ "Diagonalize_H2p_C", "classvotca_1_1xtp_1_1RPA.html#a9be0f52875d4a86dde4a7dc4129731e4", null ],
+    [ "Diagonalize_H2p_Projected", "classvotca_1_1xtp_1_1RPA.html#a1f07be85d447d567fec65a8e5ac7b917", null ],
     [ "getEta", "classvotca_1_1xtp_1_1RPA.html#aa666474318d92652cad785335427b0f2", null ],
     [ "getRPAInputEnergies", "classvotca_1_1xtp_1_1RPA.html#aa98d35a69c212a45c3a951508a46e4c7", null ],
     [ "ResponseSum", "classvotca_1_1xtp_1_1RPA.html#a2c5b2ee2f66c4648228c5b3a28c8a772", null ],

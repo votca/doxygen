@@ -21,5 +21,6 @@ var searchData=
   ['qmtool_18',['QMTool',['../classvotca_1_1xtp_1_1QMTool.html',1,'votca::xtp']]],
   ['qmtoolfactory_19',['QMToolFactory',['../classvotca_1_1xtp_1_1QMToolFactory.html',1,'votca::xtp']]],
   ['qpfunc_20',['QPFunc',['../classvotca_1_1xtp_1_1GW_1_1QPFunc.html',1,'votca::xtp::GW::QPFunc'],['../classvotca_1_1xtp_1_1GW__UKS_1_1QPFunc.html',1,'votca::xtp::GW_UKS::QPFunc']]],
-  ['quadraturefactory_21',['QuadratureFactory',['../classvotca_1_1xtp_1_1QuadratureFactory.html',1,'votca::xtp']]]
+  ['qsgwdumpstate_21',['QSGWDumpState',['../structvotca_1_1xtp_1_1GW_1_1QSGWDumpState.html',1,'votca::xtp::GW']]],
+  ['quadraturefactory_22',['QuadratureFactory',['../classvotca_1_1xtp_1_1QuadratureFactory.html',1,'votca::xtp']]]
 ];

@@ -44,7 +44,7 @@ var searchData=
   ['gridsize_5f_41',['gridsize_',['../classvotca_1_1xtp_1_1Esp2multipole.html#a87321a2aec538ce70a541cfef00afc59',1,'votca::xtp::Esp2multipole::gridsize_'],['../classvotca_1_1xtp_1_1Density2Gyration.html#a45b6bedfb1c93cc6fef9eb8f990a7c45',1,'votca::xtp::Density2Gyration::gridsize_']]],
   ['gridspacing_5f_42',['gridspacing_',['../classvotca_1_1xtp_1_1Grid.html#a0da46cf26ca7667eb3cb916c9d1227c0',1,'votca::xtp::Grid']]],
   ['gridvalues_5f_43',['gridvalues_',['../classvotca_1_1xtp_1_1Grid.html#a3a038940cda09ad03868ade146d5ff16',1,'votca::xtp::Grid']]],
-  ['group_5f_44',['group_',['../classvotca_1_1csg_1_1Interaction.html#a8bef9937b044f0f2220d20fbea765bc2',1,'votca::csg::Interaction']]],
+  ['group_5f_44',['group_',['../classvotca_1_1csg_1_1Interaction.html#a8bef9937b044f0f2220d20fbea765bc2',1,'votca::csg::Interaction::group_'],['../classvotca_1_1xtp_1_1MOSymmetry.html#a32a81a0fe811fb823614d97c3ce6c678',1,'votca::xtp::MOSymmetry::group_']]],
   ['group_5fid_5f_45',['group_id_',['../classvotca_1_1csg_1_1Interaction.html#a9db129b743a2b698740c541120e750f7',1,'votca::csg::Interaction']]],
   ['groups_5f_46',['groups_',['../classvotca_1_1csg_1_1RDFCalculator.html#ad996e185295d7c595aca3c9192f973fd',1,'votca::csg::RDFCalculator::groups_'],['../classvotca_1_1csg_1_1Imc.html#a4a9548bd1bf27250b9ff63ab6ea7c566',1,'votca::csg::Imc::groups_']]],
   ['grow_47',['grow',['../structvotca_1_1xtp_1_1ActiveRegion_1_1Options.html#a609fd32c86f81e6f183f25e5f64ed885',1,'votca::xtp::ActiveRegion::Options']]],
