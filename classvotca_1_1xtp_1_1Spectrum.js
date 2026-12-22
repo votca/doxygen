@@ -22,5 +22,6 @@ var classvotca_1_1xtp_1_1Spectrum =
     [ "output_file_", "classvotca_1_1xtp_1_1Spectrum.html#a88f150785e0a2c02e96e9c6749d900ae", null ],
     [ "shiftby_", "classvotca_1_1xtp_1_1Spectrum.html#aa548b9e733927af40ac3f89db6c3f88b", null ],
     [ "spectrum_type_", "classvotca_1_1xtp_1_1Spectrum.html#a2f5926c889723c489b63ddedea683f5c", null ],
+    [ "tddft_", "classvotca_1_1xtp_1_1Spectrum.html#a2fb073055ec9b6d16a39b5990f5d3946", null ],
     [ "upper_", "classvotca_1_1xtp_1_1Spectrum.html#a07ccaf74957693c752ca598c21437699", null ]
 ];

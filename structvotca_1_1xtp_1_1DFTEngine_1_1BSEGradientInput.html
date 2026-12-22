@@ -163,6 +163,7 @@ Public Attributes</h2></td></tr>
 <tr class="memitem:aa6550e156a428cdaf71b9fb0c07bfa3f" id="r_aa6550e156a428cdaf71b9fb0c07bfa3f"><td class="memItemLeft">std::string&#160;</td><td class="memItemRight"><a class="el" href="#aa6550e156a428cdaf71b9fb0c07bfa3f">out_of_window_shift</a> = &quot;max&quot;</td></tr>
 <tr class="memitem:a77b7f6c80bc23eb18edd59ba5660751c" id="r_a77b7f6c80bc23eb18edd59ba5660751c"><td class="memItemLeft">double&#160;</td><td class="memItemRight"><a class="el" href="#a77b7f6c80bc23eb18edd59ba5660751c">out_of_window_fit_fraction</a> = 0.3</td></tr>
 <tr class="memitem:a89ee8e07f846b13c1e7c1ba20ed107f2" id="r_a89ee8e07f846b13c1e7c1ba20ed107f2"><td class="memItemLeft">bool&#160;</td><td class="memItemRight"><a class="el" href="#a89ee8e07f846b13c1e7c1ba20ed107f2">density_only</a> = false</td></tr>
+<tr class="memitem:aacdb03e6d1c87b8abf35c88df6b7c156" id="r_aacdb03e6d1c87b8abf35c88df6b7c156"><td class="memItemLeft">bool&#160;</td><td class="memItemRight"><a class="el" href="#aacdb03e6d1c87b8abf35c88df6b7c156">tddft</a> = false</td></tr>
 </table>
 <a name="details" id="details"></a><h2 id="header-details" class="groupheader">Detailed Description</h2>
 <div class="textblock"><p>Input of BSEExcitationGradient: one <a class="el" href="classvotca_1_1xtp_1_1BSE.html">BSE</a> state and the orbital energies its Hamiltonian was built with. The energies are taken as KS energies plus geometry-independent shifts (fixed QP corrections): e_p(R) = eps_p(R) + (<a class="el" href="#a7b8ee8faac9e528fdad96c42f2023e26">energies_bse(p)</a> - eps_p) at the reference. </p>
@@ -496,6 +497,23 @@ Public Attributes</h2></td></tr>
 </div><div class="memdoc">
 
 <p class="definition">Definition at line <a class="el" href="dftengine_8h_source.html#l00251">251</a> of file <a class="el" href="dftengine_8h_source.html">dftengine.h</a>.</p>
+
+</div>
+</div>
+<a id="aacdb03e6d1c87b8abf35c88df6b7c156" name="aacdb03e6d1c87b8abf35c88df6b7c156"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#aacdb03e6d1c87b8abf35c88df6b7c156">&#9670;&#160;</a></span>tddft</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">bool votca::xtp::DFTEngine::BSEGradientInput::tddft = false</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+<p><a class="el" href="classvotca_1_1xtp_1_1TDDFT.html" title="Linear-response TDDFT on the DFT orbitals of an orb file.">TDDFT</a> excitation (X, Y of the task tddft) instead of a <a class="el" href="classvotca_1_1xtp_1_1BSE.html">BSE</a> one: the energies are the KS energies (energies_bse), the direct term is the unscreened Coulomb interaction scaled by the exact-exchange fraction of the functional (no <a class="el" href="classvotca_1_1xtp_1_1RPA.html">RPA</a>: rpamin/rpamax are not used, energies_rpa may be empty), and the xc kernel f_xc of the functional is added to A and B. Its dependence on the ground-state density (third functional derivative) is taken by central differences of f_xc along the transition density. Relaxed density only (density_only). </p>
+
+<p class="definition">Definition at line <a class="el" href="dftengine_8h_source.html#l00310">310</a> of file <a class="el" href="dftengine_8h_source.html">dftengine.h</a>.</p>
 
 </div>
 </div>

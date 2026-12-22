@@ -73,6 +73,7 @@ var classvotca_1_1xtp_1_1DFTEngine =
     [ "QPGradientInputFromOrbitals", "classvotca_1_1xtp_1_1DFTEngine.html#a5d865fa6c9b11f0584f5b56c4564c057", null ],
     [ "QPGradientInputUKSFromOrbitals", "classvotca_1_1xtp_1_1DFTEngine.html#a3a317e25e2d15daeeede27e2bec6d0d6", null ],
     [ "RelaxedDensityMatrix", "classvotca_1_1xtp_1_1DFTEngine.html#a33abc730cb0a9dc923a4ca6511d3a0f4", null ],
+    [ "RelaxedDensityMatrixTDDFT", "classvotca_1_1xtp_1_1DFTEngine.html#a7a82982e6a508b96bbc1cabefccd7ea7", null ],
     [ "ReportDimensionsAndMemory", "classvotca_1_1xtp_1_1DFTEngine.html#a2cf87d94d4baa6735ab062ad126c6676", null ],
     [ "ReturnSetupCache", "classvotca_1_1xtp_1_1DFTEngine.html#a776cd69058c2d418a6f292f9e0838d4e", null ],
     [ "RISetupKey", "classvotca_1_1xtp_1_1DFTEngine.html#af1dbe97171b37b92981aae776419d83e", null ],

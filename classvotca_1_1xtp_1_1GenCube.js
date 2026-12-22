@@ -16,5 +16,6 @@ var classvotca_1_1xtp_1_1GenCube =
     [ "output_file_", "classvotca_1_1xtp_1_1GenCube.html#a5c5406d4b5c6bf5611ba21070c199896", null ],
     [ "padding_", "classvotca_1_1xtp_1_1GenCube.html#ac45a061c84bc46e45bd4c26e4b48fafe", null ],
     [ "state_", "classvotca_1_1xtp_1_1GenCube.html#ab690f298b2887b596bda2a471137b5b5", null ],
-    [ "steps_", "classvotca_1_1xtp_1_1GenCube.html#a47d06c22fbf5bdc2a6d403cbb0a70491", null ]
+    [ "steps_", "classvotca_1_1xtp_1_1GenCube.html#a47d06c22fbf5bdc2a6d403cbb0a70491", null ],
+    [ "tddft_", "classvotca_1_1xtp_1_1GenCube.html#a53576b830047817263531975e77723cd", null ]
 ];

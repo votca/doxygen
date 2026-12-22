@@ -181,6 +181,8 @@ var dir_ecad8a17c1b94dc5d36f1b2896e388f8 =
     [ "stochasticnetworkfit.h", "stochasticnetworkfit_8h.html", "stochasticnetworkfit_8h" ],
     [ "symmetric_matrix.h", "symmetric__matrix_8h.html", "symmetric__matrix_8h" ],
     [ "symmetric_tiles.h", "symmetric__tiles_8h.html", "symmetric__tiles_8h" ],
+    [ "tddft.h", "tddft_8h.html", "tddft_8h" ],
+    [ "tddft_kernel.h", "tddft__kernel_8h.html", "tddft__kernel_8h" ],
     [ "threecenter.h", "threecenter_8h.html", "threecenter_8h" ],
     [ "tofgraph.h", "tofgraph_8h.html", "tofgraph_8h" ],
     [ "tofsimulation.h", "tofsimulation_8h.html", "tofsimulation_8h" ],

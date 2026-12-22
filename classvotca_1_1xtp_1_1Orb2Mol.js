@@ -13,5 +13,6 @@ var classvotca_1_1xtp_1_1Orb2Mol =
     [ "nto_min_weight_", "classvotca_1_1xtp_1_1Orb2Mol.html#ad70c7923590741c6597f143dac9e5e76", null ],
     [ "nto_state_", "classvotca_1_1xtp_1_1Orb2Mol.html#a09c4221232829fa328703bbf3b7c426f", null ],
     [ "orbfile_", "classvotca_1_1xtp_1_1Orb2Mol.html#a3e7e798765b543e9c712290740a91916", null ],
+    [ "tddft_", "classvotca_1_1xtp_1_1Orb2Mol.html#a04f5f3cc1d5c8e0dc7fb9a2cf33da8fe", null ],
     [ "xyzfile_", "classvotca_1_1xtp_1_1Orb2Mol.html#a1e4eb32c62551e94083ee2698a22c01d", null ]
 ];

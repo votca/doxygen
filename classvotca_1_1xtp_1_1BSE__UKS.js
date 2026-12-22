@@ -19,6 +19,7 @@ var classvotca_1_1xtp_1_1BSE__UKS =
     [ "ReleaseDirectCaches", "classvotca_1_1xtp_1_1BSE__UKS.html#ac8be7ea8f55165b4b3073e9d1f91b034", null ],
     [ "ScreenedInteraction", "classvotca_1_1xtp_1_1BSE__UKS.html#a7310ef74d92d3859c317faf74693efa1", null ],
     [ "setReactionField", "classvotca_1_1xtp_1_1BSE__UKS.html#a3b6eb673c58b5f13f4b774ed2168fc06", null ],
+    [ "setTDDFTKernel", "classvotca_1_1xtp_1_1BSE__UKS.html#ad7831bdacb4076684dab422b0507be72", null ],
     [ "Solve_excitons_uks", "classvotca_1_1xtp_1_1BSE__UKS.html#ad6c21bcc426d98c3ad9a236e00cb4d80", null ],
     [ "Solve_excitons_uks_BTDA", "classvotca_1_1xtp_1_1BSE__UKS.html#ac6dc571cc97a74f0c04d926ddd1d8c4e", null ],
     [ "Solve_excitons_uks_TDA", "classvotca_1_1xtp_1_1BSE__UKS.html#afabb89bdfaba0b20e6a2fa712e2d67d9", null ],
@@ -40,5 +41,6 @@ var classvotca_1_1xtp_1_1BSE__UKS =
     [ "log_", "classvotca_1_1xtp_1_1BSE__UKS.html#a92e7cb0f65c5ad12db60aa5375126e2e", null ],
     [ "Mmn_", "classvotca_1_1xtp_1_1BSE__UKS.html#aec3c2ecc242f2a68fc92db4c2afecad9", null ],
     [ "opt_", "classvotca_1_1xtp_1_1BSE__UKS.html#a3e690ab647c58ba57f47044c6808c27e", null ],
-    [ "reaction_field_", "classvotca_1_1xtp_1_1BSE__UKS.html#a6fddfc572ea979fb290f8b557a815e2e", null ]
+    [ "reaction_field_", "classvotca_1_1xtp_1_1BSE__UKS.html#a6fddfc572ea979fb290f8b557a815e2e", null ],
+    [ "xc_kernel_", "classvotca_1_1xtp_1_1BSE__UKS.html#aada85f08544614aefae5f3b0b7951b27", null ]
 ];

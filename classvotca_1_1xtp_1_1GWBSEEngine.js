@@ -19,6 +19,7 @@ var classvotca_1_1xtp_1_1GWBSEEngine =
     [ "do_guess_", "classvotca_1_1xtp_1_1GWBSEEngine.html#aa8177b9268661adff09d2c2d8ce74571", null ],
     [ "do_gwbse_", "classvotca_1_1xtp_1_1GWBSEEngine.html#af11a2f0d6ea5d3d2160c52274bc954c7", null ],
     [ "do_localize_", "classvotca_1_1xtp_1_1GWBSEEngine.html#a5e21523723cad2165cf388963c1b405e", null ],
+    [ "do_tddft_", "classvotca_1_1xtp_1_1GWBSEEngine.html#a452b70c6b8ac6df13e6e5b559b218548", null ],
     [ "guess_archiveA_", "classvotca_1_1xtp_1_1GWBSEEngine.html#aba8561e3261656970dc27d167a5a9fcd", null ],
     [ "guess_archiveB_", "classvotca_1_1xtp_1_1GWBSEEngine.html#af9bb321afcfda1e226f11029b6e63c07", null ],
     [ "gwbse_options_", "classvotca_1_1xtp_1_1GWBSEEngine.html#a453b45ca9bdc1ab4d4b6263db1668640", null ],
@@ -27,5 +28,6 @@ var classvotca_1_1xtp_1_1GWBSEEngine =
     [ "MO_file_", "classvotca_1_1xtp_1_1GWBSEEngine.html#a0ba157ef712e684f6a759d2397ebb505", null ],
     [ "pLog_", "classvotca_1_1xtp_1_1GWBSEEngine.html#a849d71d2228ad4ae83c3b67d1212a6aa", null ],
     [ "qmpackage_", "classvotca_1_1xtp_1_1GWBSEEngine.html#aa4989461a65889850cc8368c7b9cce56", null ],
-    [ "summary_", "classvotca_1_1xtp_1_1GWBSEEngine.html#ae72e639335038a1f060ca198abea1712", null ]
+    [ "summary_", "classvotca_1_1xtp_1_1GWBSEEngine.html#ae72e639335038a1f060ca198abea1712", null ],
+    [ "tddft_options_", "classvotca_1_1xtp_1_1GWBSEEngine.html#a32ff446b34817438729c57fdbe76bdd1", null ]
 ];

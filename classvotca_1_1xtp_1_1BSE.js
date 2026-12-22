@@ -33,6 +33,7 @@ var classvotca_1_1xtp_1_1BSE =
     [ "ScreenedInteraction", "classvotca_1_1xtp_1_1BSE.html#accbe5c31ef675beb82451c12751eca3d", null ],
     [ "setReactionField", "classvotca_1_1xtp_1_1BSE.html#a05a682f39a8fa20d77d2ce4e026c4d3c", null ],
     [ "setStateMatrixMemory", "classvotca_1_1xtp_1_1BSE.html#aa266ad41351798b3966f82d0207388fd", null ],
+    [ "setTDDFTKernel", "classvotca_1_1xtp_1_1BSE.html#a10bf0a78a300e9bb8179db242b6d71f2", null ],
     [ "SetupDirectInteractionOperator", "classvotca_1_1xtp_1_1BSE.html#a84c038bd5b1c604b36bb3a367d7890a8", null ],
     [ "solve_hermitian", "classvotca_1_1xtp_1_1BSE.html#adafcbc07a797f26a80d7c37af0be3a0a", null ],
     [ "Solve_nonhermitian", "classvotca_1_1xtp_1_1BSE.html#addbadaf42bdafe21d939543478273999", null ],
@@ -63,5 +64,6 @@ var classvotca_1_1xtp_1_1BSE =
     [ "Mmn_", "classvotca_1_1xtp_1_1BSE.html#aa964eaf4fd59afb1ab17bbbb47bad4d6", null ],
     [ "opt_", "classvotca_1_1xtp_1_1BSE.html#a66644cf517702e15e5073f55f017d3a8", null ],
     [ "reaction_field_", "classvotca_1_1xtp_1_1BSE.html#abe14d1b3dd4e01052cd376c3f2695505", null ],
-    [ "state_matrix_bytes_", "classvotca_1_1xtp_1_1BSE.html#a1c2d1dcb7b9d048d6fd34f861f0fd7ac", null ]
+    [ "state_matrix_bytes_", "classvotca_1_1xtp_1_1BSE.html#a1c2d1dcb7b9d048d6fd34f861f0fd7ac", null ],
+    [ "xc_kernel_", "classvotca_1_1xtp_1_1BSE.html#af3fc1487ea39805018b2418395fa5993", null ]
 ];

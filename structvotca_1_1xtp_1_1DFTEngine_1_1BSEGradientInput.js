@@ -20,6 +20,7 @@ var structvotca_1_1xtp_1_1DFTEngine_1_1BSEGradientInput =
     [ "sigma_eta", "structvotca_1_1xtp_1_1DFTEngine_1_1BSEGradientInput.html#aabddea7e675c5fe7a45055812354d4e5", null ],
     [ "sigma_integrator", "structvotca_1_1xtp_1_1DFTEngine_1_1BSEGradientInput.html#a35a2f3f47a8522cd76c261164fbef56c", null ],
     [ "singlet", "structvotca_1_1xtp_1_1DFTEngine_1_1BSEGradientInput.html#abc6ad84eb3e100fa86854378f9c83b48", null ],
+    [ "tddft", "structvotca_1_1xtp_1_1DFTEngine_1_1BSEGradientInput.html#aacdb03e6d1c87b8abf35c88df6b7c156", null ],
     [ "vmin", "structvotca_1_1xtp_1_1DFTEngine_1_1BSEGradientInput.html#a95275d6eff446f4a3da4db828b8fc24a", null ],
     [ "X", "structvotca_1_1xtp_1_1DFTEngine_1_1BSEGradientInput.html#a5a4b35e7ad5b75fbc2aa4d2c8e115e41", null ],
     [ "Y", "structvotca_1_1xtp_1_1DFTEngine_1_1BSEGradientInput.html#a3ea615239b186e320c67f5b7f2799e97", null ]

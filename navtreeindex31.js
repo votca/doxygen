@@ -1,5 +1,15 @@
 var NAVTREEINDEX31 =
 {
+"classvotca_1_1xtp_1_1EwaldPeriodicDipoleOperator.html#a61f51c1582fab53c799ec1e69035da02":[3,0,3,2,93,6],
+"classvotca_1_1xtp_1_1EwaldPeriodicDipoleOperator.html#a87c833a9074f07bb9110702d7e239156":[2,0,3,2,98,25],
+"classvotca_1_1xtp_1_1EwaldPeriodicDipoleOperator.html#a87c833a9074f07bb9110702d7e239156":[3,0,3,2,93,25],
+"classvotca_1_1xtp_1_1EwaldPeriodicDipoleOperator.html#a8e3f703459cea2cd2b517fcdcb17bf52":[2,0,3,2,98,2],
+"classvotca_1_1xtp_1_1EwaldPeriodicDipoleOperator.html#a8e3f703459cea2cd2b517fcdcb17bf52":[3,0,3,2,93,2],
+"classvotca_1_1xtp_1_1EwaldPeriodicDipoleOperator.html#a953b62e965c14db4a755b1fceff8f9e5":[2,0,3,2,98,26],
+"classvotca_1_1xtp_1_1EwaldPeriodicDipoleOperator.html#a953b62e965c14db4a755b1fceff8f9e5":[3,0,3,2,93,26],
+"classvotca_1_1xtp_1_1EwaldPeriodicDipoleOperator.html#a9981ebf3eb4ae5b3692519a59ce1ef3a":[2,0,3,2,98,7],
+"classvotca_1_1xtp_1_1EwaldPeriodicDipoleOperator.html#a9981ebf3eb4ae5b3692519a59ce1ef3a":[3,0,3,2,93,7],
+"classvotca_1_1xtp_1_1EwaldPeriodicDipoleOperator.html#a99e614978e56f9c4521bf5ef891728d0":[2,0,3,2,98,13],
 "classvotca_1_1xtp_1_1EwaldPeriodicDipoleOperator.html#a99e614978e56f9c4521bf5ef891728d0":[3,0,3,2,93,13],
 "classvotca_1_1xtp_1_1EwaldPeriodicDipoleOperator.html#aaf063fa8c1fdab2b53cdfb2cc1496f3e":[2,0,3,2,98,5],
 "classvotca_1_1xtp_1_1EwaldPeriodicDipoleOperator.html#aaf063fa8c1fdab2b53cdfb2cc1496f3e":[3,0,3,2,93,5],
@@ -239,15 +249,5 @@ var NAVTREEINDEX31 =
 "classvotca_1_1xtp_1_1EwaldRegion.html#a8e81a9b030e6d0c88fb6cf039396994f":[3,0,3,2,97,2],
 "classvotca_1_1xtp_1_1EwaldRegion.html#a9223345be2d16f23eb98b1cef1cf197f":[2,0,3,2,102,4],
 "classvotca_1_1xtp_1_1EwaldRegion.html#a9223345be2d16f23eb98b1cef1cf197f":[3,0,3,2,97,4],
-"classvotca_1_1xtp_1_1EwaldRegion.html#a97204687f3ef9f3dc543578aedac034a":[2,0,3,2,102,31],
-"classvotca_1_1xtp_1_1EwaldRegion.html#a97204687f3ef9f3dc543578aedac034a":[3,0,3,2,97,31],
-"classvotca_1_1xtp_1_1EwaldRegion.html#aa91f945443117403f34d8481d5f946bc":[2,0,3,2,102,3],
-"classvotca_1_1xtp_1_1EwaldRegion.html#aa91f945443117403f34d8481d5f946bc":[3,0,3,2,97,3],
-"classvotca_1_1xtp_1_1EwaldRegion.html#aa93b55f8fc63d565d70f5cbac517e057":[2,0,3,2,102,1],
-"classvotca_1_1xtp_1_1EwaldRegion.html#aa93b55f8fc63d565d70f5cbac517e057":[3,0,3,2,97,1],
-"classvotca_1_1xtp_1_1EwaldRegion.html#ab7767d9921792f86c95723ba94734013":[2,0,3,2,102,14],
-"classvotca_1_1xtp_1_1EwaldRegion.html#ab7767d9921792f86c95723ba94734013":[3,0,3,2,97,14],
-"classvotca_1_1xtp_1_1EwaldRegion.html#abfa8f64ad1f218708b2259c3f1e79493":[2,0,3,2,102,38],
-"classvotca_1_1xtp_1_1EwaldRegion.html#abfa8f64ad1f218708b2259c3f1e79493":[3,0,3,2,97,38],
-"classvotca_1_1xtp_1_1EwaldRegion.html#ac49d8ec370ca23db47d8a9408920fbca":[2,0,3,2,102,17]
+"classvotca_1_1xtp_1_1EwaldRegion.html#a97204687f3ef9f3dc543578aedac034a":[2,0,3,2,102,31]
 };

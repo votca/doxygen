@@ -7,7 +7,7 @@ var searchData=
   ['seconds_4',['seconds',['../namespacevotca_1_1tools.html#a3db9e566728fce7d4132a1d849f0ef27aaec33998ea28f09699da74d05dfd32d2',1,'votca::tools']]],
   ['single_5fbead_5',['single_bead',['../classvotca_1_1csg_1_1BeadMotif.html#a76a909b77d9c3a337957f30c46506010adee109dd3c2e62142b4c48853dc1f68b',1,'votca::csg::BeadMotif']]],
   ['single_5fstructure_6',['single_structure',['../classvotca_1_1csg_1_1BeadMotif.html#a76a909b77d9c3a337957f30c46506010ae021c3b951d140cbf153d14500304992',1,'votca::csg::BeadMotif']]],
-  ['singlet_7',['Singlet',['../classvotca_1_1xtp_1_1QMStateType.html#ac99cbd6d6ed98f669041f0840b09dfe7ac2ca29ef89597f341a74e08f205c4552',1,'votca::xtp::QMStateType']]],
+  ['singlet_7',['Singlet',['../classvotca_1_1xtp_1_1QMStateType.html#ac99cbd6d6ed98f669041f0840b09dfe7ac2ca29ef89597f341a74e08f205c4552',1,'votca::xtp::QMStateType::Singlet'],['../classvotca_1_1xtp_1_1TDDFTKernel.html#a4c34de8045f7878d465554223d126969a0d1191428c8efa8d36c550be55148e4b',1,'votca::xtp::TDDFTKernel::Singlet']]],
   ['sink_8',['Sink',['../classvotca_1_1xtp_1_1ToFGraph.html#a113d5fa81ea4e55e484c12327f904797a1eb558b5d865ebabb06575f5f0042599',1,'votca::xtp::ToFGraph']]],
   ['slab_9',['Slab',['../namespacevotca_1_1xtp.html#a805da6509b1003a31951ae4099c3e492a07605c26b7bd2e8b30a21a990c4cab00',1,'votca::xtp']]],
   ['smalldenom_10',['smalldenom',['../classvotca_1_1xtp_1_1NewtonRapson.html#af3d3b1b029180a9d4aaa6bfeee3f0741af85d9dd78d4c83fb4fa4bd3c2a6fff9c',1,'votca::xtp::NewtonRapson']]],

@@ -19,6 +19,7 @@ var structvotca_1_1xtp_1_1DFTEngine_1_1BSEGradientInputUKS =
     [ "rpamin", "structvotca_1_1xtp_1_1DFTEngine_1_1BSEGradientInputUKS.html#a53ba544be03cc1148b13761e8e4b419a", null ],
     [ "sigma_eta", "structvotca_1_1xtp_1_1DFTEngine_1_1BSEGradientInputUKS.html#a21a6417f6eaf52f22c33c9fa21c4b505", null ],
     [ "sigma_integrator", "structvotca_1_1xtp_1_1DFTEngine_1_1BSEGradientInputUKS.html#aedef1bb7688ff34dbdb5f1d1673a1537", null ],
+    [ "tddft", "structvotca_1_1xtp_1_1DFTEngine_1_1BSEGradientInputUKS.html#a95a9c932c8ba37c6e5e313c54298c7a8", null ],
     [ "vmin", "structvotca_1_1xtp_1_1DFTEngine_1_1BSEGradientInputUKS.html#a1a4e5b8eba3ac26407db18a5fc2ac905", null ],
     [ "X", "structvotca_1_1xtp_1_1DFTEngine_1_1BSEGradientInputUKS.html#a587a1b27f6cc9baf13abcae790b79108", null ],
     [ "Y", "structvotca_1_1xtp_1_1DFTEngine_1_1BSEGradientInputUKS.html#a7d14fb6f309578e6b0cbb2251955ec07", null ]

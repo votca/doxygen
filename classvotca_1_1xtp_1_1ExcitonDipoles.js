@@ -9,5 +9,6 @@ var classvotca_1_1xtp_1_1ExcitonDipoles =
     [ "nstates_", "classvotca_1_1xtp_1_1ExcitonDipoles.html#aa03027f2f5aebb83c54af0dcf7513c2e", null ],
     [ "orbfile_", "classvotca_1_1xtp_1_1ExcitonDipoles.html#af98a79b45074bb7448f2f9db5f9d8cbe", null ],
     [ "outfile_", "classvotca_1_1xtp_1_1ExcitonDipoles.html#a112995e839d95b1fba307d3f80c101c6", null ],
-    [ "spin_", "classvotca_1_1xtp_1_1ExcitonDipoles.html#a89f25a04f254cfef23b18d2c2837e56a", null ]
+    [ "spin_", "classvotca_1_1xtp_1_1ExcitonDipoles.html#a89f25a04f254cfef23b18d2c2837e56a", null ],
+    [ "tddft_", "classvotca_1_1xtp_1_1ExcitonDipoles.html#a99bc29ec905206fc45289bb02ab6b744", null ]
 ];

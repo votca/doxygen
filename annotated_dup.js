@@ -451,6 +451,8 @@ var annotated_dup =
         [ "TCMatrix_dft", "classvotca_1_1xtp_1_1TCMatrix__dft.html", "classvotca_1_1xtp_1_1TCMatrix__dft" ],
         [ "TCMatrix_gwbse", "classvotca_1_1xtp_1_1TCMatrix__gwbse.html", "classvotca_1_1xtp_1_1TCMatrix__gwbse" ],
         [ "TCMatrix_gwbse_spin", "structvotca_1_1xtp_1_1TCMatrix__gwbse__spin.html", "structvotca_1_1xtp_1_1TCMatrix__gwbse__spin" ],
+        [ "TDDFT", "classvotca_1_1xtp_1_1TDDFT.html", "classvotca_1_1xtp_1_1TDDFT" ],
+        [ "TDDFTKernel", "classvotca_1_1xtp_1_1TDDFTKernel.html", "classvotca_1_1xtp_1_1TDDFTKernel" ],
         [ "ThinningWaitingTime", "classvotca_1_1xtp_1_1ThinningWaitingTime.html", "classvotca_1_1xtp_1_1ThinningWaitingTime" ],
         [ "TimeDependentRates", "classvotca_1_1xtp_1_1TimeDependentRates.html", "classvotca_1_1xtp_1_1TimeDependentRates" ],
         [ "TimeStamp", "classvotca_1_1xtp_1_1TimeStamp.html", "classvotca_1_1xtp_1_1TimeStamp" ],
@@ -468,6 +470,7 @@ var annotated_dup =
         [ "Vxc_Potential", "classvotca_1_1xtp_1_1Vxc__Potential.html", "classvotca_1_1xtp_1_1Vxc__Potential" ],
         [ "WaitingTimeStrategy", "classvotca_1_1xtp_1_1WaitingTimeStrategy.html", "classvotca_1_1xtp_1_1WaitingTimeStrategy" ],
         [ "WeightedGram", "classvotca_1_1xtp_1_1WeightedGram.html", "classvotca_1_1xtp_1_1WeightedGram" ],
+        [ "XCAugmentedOperator", "classvotca_1_1xtp_1_1XCAugmentedOperator.html", "classvotca_1_1xtp_1_1XCAugmentedOperator" ],
         [ "XtpApplication", "classvotca_1_1xtp_1_1XtpApplication.html", "classvotca_1_1xtp_1_1XtpApplication" ],
         [ "XTPDFT", "classvotca_1_1xtp_1_1XTPDFT.html", "classvotca_1_1xtp_1_1XTPDFT" ]
       ] ],

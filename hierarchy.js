@@ -89,6 +89,7 @@ var hierarchy =
     ] ],
     [ "votca::xtp::BFGSTRM", "classvotca_1_1xtp_1_1BFGSTRM.html", null ],
     [ "votca::xtp::EwaldRealSpaceInteractor::BFunctions", "structvotca_1_1xtp_1_1EwaldRealSpaceInteractor_1_1BFunctions.html", null ],
+    [ "votca::xtp::TDDFT::Block", "structvotca_1_1xtp_1_1TDDFT_1_1Block.html", null ],
     [ "votca::tools::RangeParser::block_t", "structvotca_1_1tools_1_1RangeParser_1_1block__t.html", null ],
     [ "votca::csg::BondBead", "classvotca_1_1csg_1_1BondBead.html", null ],
     [ "votca::csg::BoundaryCondition", "classvotca_1_1csg_1_1BoundaryCondition.html", [
@@ -255,7 +256,8 @@ var hierarchy =
         [ "votca::xtp::BSE_OPERATOR_UKS< 1, 0, 0, 0 >", "classvotca_1_1xtp_1_1BSE__OPERATOR__UKS.html", null ],
         [ "votca::xtp::BSE_OPERATOR_UKS< 0, 1, 0, 0 >", "classvotca_1_1xtp_1_1BSE__OPERATOR__UKS.html", null ],
         [ "votca::xtp::BSE_OPERATOR< cqp, cx, cd, cd2 >", "classvotca_1_1xtp_1_1BSE__OPERATOR.html", null ],
-        [ "votca::xtp::BSE_OPERATOR_UKS< cqp, cx, cd, cd2 >", "classvotca_1_1xtp_1_1BSE__OPERATOR__UKS.html", null ]
+        [ "votca::xtp::BSE_OPERATOR_UKS< cqp, cx, cd, cd2 >", "classvotca_1_1xtp_1_1BSE__OPERATOR__UKS.html", null ],
+        [ "votca::xtp::XCAugmentedOperator< Op >", "classvotca_1_1xtp_1_1XCAugmentedOperator.html", null ]
       ] ]
     ] ],
     [ "votca::tools::EigenSystem", "classvotca_1_1tools_1_1EigenSystem.html", null ],
@@ -414,6 +416,7 @@ var hierarchy =
     [ "votca::xtp::EwaldReciprocalSpaceSum::KVector", "structvotca_1_1xtp_1_1EwaldReciprocalSpaceSum_1_1KVector.html", null ],
     [ "votca::xtp::LatticeModel", "classvotca_1_1xtp_1_1LatticeModel.html", null ],
     [ "votca::xtp::LebedevGrid", "classvotca_1_1xtp_1_1LebedevGrid.html", null ],
+    [ "votca::xtp::TDDFT::Level", "structvotca_1_1xtp_1_1TDDFT_1_1Level.html", null ],
     [ "votca::xtp::LifetimeSimulation", "classvotca_1_1xtp_1_1LifetimeSimulation.html", null ],
     [ "votca::xtp::KMCEngine::Limits", "structvotca_1_1xtp_1_1KMCEngine_1_1Limits.html", null ],
     [ "votca::Log", "structvotca_1_1Log.html", null ],
@@ -628,6 +631,7 @@ var hierarchy =
     [ "votca::xtp::qp_solver::SolverOptions", "structvotca_1_1xtp_1_1qp__solver_1_1SolverOptions.html", null ],
     [ "votca::xtp::AOGaussianSites::Source", "structvotca_1_1xtp_1_1AOGaussianSites_1_1Source.html", null ],
     [ "votca::xtp::GridContainers::spherical_grid", "structvotca_1_1xtp_1_1GridContainers_1_1spherical__grid.html", null ],
+    [ "votca::xtp::TDDFTKernel::SpinBlock", "structvotca_1_1xtp_1_1TDDFTKernel_1_1SpinBlock.html", null ],
     [ "votca::xtp::BSE_OPERATOR_UKS&lt; cqp, cx, cd, cd2 &gt;::SpinBlockInfo", "structvotca_1_1xtp_1_1BSE__OPERATOR__UKS_1_1SpinBlockInfo.html", null ],
     [ "votca::xtp::ConvergenceAcc::SpinDensity", "structvotca_1_1xtp_1_1ConvergenceAcc_1_1SpinDensity.html", null ],
     [ "votca::xtp::DFTEngine::SpinDensity", "structvotca_1_1xtp_1_1DFTEngine_1_1SpinDensity.html", null ],
@@ -672,6 +676,9 @@ var hierarchy =
       [ "votca::xtp::TCMatrix_gwbse", "classvotca_1_1xtp_1_1TCMatrix__gwbse.html", null ]
     ] ],
     [ "votca::xtp::TCMatrix_gwbse_spin", "structvotca_1_1xtp_1_1TCMatrix__gwbse__spin.html", null ],
+    [ "votca::xtp::TDDFT", "classvotca_1_1xtp_1_1TDDFT.html", null ],
+    [ "votca::xtp::Orbitals::TDDFTData", "structvotca_1_1xtp_1_1Orbitals_1_1TDDFTData.html", null ],
+    [ "votca::xtp::TDDFTKernel", "classvotca_1_1xtp_1_1TDDFTKernel.html", null ],
     [ "votca::xtp::EwaldRealSpaceInteractor::TholeFactors", "structvotca_1_1xtp_1_1EwaldRealSpaceInteractor_1_1TholeFactors.html", null ],
     [ "votca::tools::Thread", "classvotca_1_1tools_1_1Thread.html", [
       [ "votca::csg::CsgApplication::Worker", "classvotca_1_1csg_1_1CsgApplication_1_1Worker.html", [
