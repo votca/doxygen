@@ -164,6 +164,7 @@ Public Attributes</h2></td></tr>
 <tr class="memitem:a77b7f6c80bc23eb18edd59ba5660751c" id="r_a77b7f6c80bc23eb18edd59ba5660751c"><td class="memItemLeft">double&#160;</td><td class="memItemRight"><a class="el" href="#a77b7f6c80bc23eb18edd59ba5660751c">out_of_window_fit_fraction</a> = 0.3</td></tr>
 <tr class="memitem:a89ee8e07f846b13c1e7c1ba20ed107f2" id="r_a89ee8e07f846b13c1e7c1ba20ed107f2"><td class="memItemLeft">bool&#160;</td><td class="memItemRight"><a class="el" href="#a89ee8e07f846b13c1e7c1ba20ed107f2">density_only</a> = false</td></tr>
 <tr class="memitem:aacdb03e6d1c87b8abf35c88df6b7c156" id="r_aacdb03e6d1c87b8abf35c88df6b7c156"><td class="memItemLeft">bool&#160;</td><td class="memItemRight"><a class="el" href="#aacdb03e6d1c87b8abf35c88df6b7c156">tddft</a> = false</td></tr>
+<tr class="memitem:ae57e9882db75e93bba66b246e69a3998" id="r_ae57e9882db75e93bba66b246e69a3998"><td class="memItemLeft">double&#160;</td><td class="memItemRight"><a class="el" href="#ae57e9882db75e93bba66b246e69a3998">zvector_tolerance</a> = 1<a class="el" href="namespacevotca_1_1tools.html#ad593ffcbc7a96312e5f11b81700aad17a5dd80bccefb34f7ef1ca94ef17e9612f">e</a>-6</td></tr>
 </table>
 <a name="details" id="details"></a><h2 id="header-details" class="groupheader">Detailed Description</h2>
 <div class="textblock"><p>Input of BSEExcitationGradient: one <a class="el" href="classvotca_1_1xtp_1_1BSE.html">BSE</a> state and the orbital energies its Hamiltonian was built with. The energies are taken as KS energies plus geometry-independent shifts (fixed QP corrections): e_p(R) = eps_p(R) + (<a class="el" href="#a7b8ee8faac9e528fdad96c42f2023e26">energies_bse(p)</a> - eps_p) at the reference. </p>
@@ -563,6 +564,23 @@ Public Attributes</h2></td></tr>
 </div><div class="memdoc">
 
 <p class="definition">Definition at line <a class="el" href="dftengine_8h_source.html#l00259">259</a> of file <a class="el" href="dftengine_8h_source.html">dftengine.h</a>.</p>
+
+</div>
+</div>
+<a id="ae57e9882db75e93bba66b246e69a3998" name="ae57e9882db75e93bba66b246e69a3998"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ae57e9882db75e93bba66b246e69a3998">&#9670;&#160;</a></span>zvector_tolerance</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">double votca::xtp::DFTEngine::BSEGradientInput::zvector_tolerance = 1<a class="el" href="namespacevotca_1_1tools.html#ad593ffcbc7a96312e5f11b81700aad17a5dd80bccefb34f7ef1ca94ef17e9612f">e</a>-6</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+<p>relative residual at which the Z-vector (CPKS) solve stops. The gradient and the relaxed densities are linear in the residual: 1e-6 is far below the optimizer thresholds; finite-difference checks use a tighter value, so that their agreement does not depend on where the iteration stops on a given platform </p>
+
+<p class="definition">Definition at line <a class="el" href="dftengine_8h_source.html#l00316">316</a> of file <a class="el" href="dftengine_8h_source.html">dftengine.h</a>.</p>
 
 </div>
 </div>

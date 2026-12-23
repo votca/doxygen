@@ -6,6 +6,7 @@ var classvotca_1_1xtp_1_1ECPBasisSet =
     [ "end", "classvotca_1_1xtp_1_1ECPBasisSet.html#ac8af028f56ef45c947c180651e5a970e", null ],
     [ "end", "classvotca_1_1xtp_1_1ECPBasisSet.html#a2025946185ad6d34785f8eee55c355c9", null ],
     [ "getElement", "classvotca_1_1xtp_1_1ECPBasisSet.html#acce2a8173bc57fe2b3853bdaa6000616", null ],
+    [ "hasElement", "classvotca_1_1xtp_1_1ECPBasisSet.html#a92d30be39f45424c178b0026f9c92034", null ],
     [ "Load", "classvotca_1_1xtp_1_1ECPBasisSet.html#abce90999ca3466403d21d7d37f528508", null ],
     [ "Name", "classvotca_1_1xtp_1_1ECPBasisSet.html#a5d29cb2003ed045d573e6837c792deee", null ],
     [ "operator<<", "classvotca_1_1xtp_1_1ECPBasisSet.html#a99fe8e2c74ba6f71a86999c6f12593c4", null ],

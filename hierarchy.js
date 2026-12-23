@@ -186,6 +186,7 @@ var hierarchy =
     [ "votca::xtp::qp_solver::CompetingRoots", "structvotca_1_1xtp_1_1qp__solver_1_1CompetingRoots.html", null ],
     [ "votca::xtp::HirshfeldPartition::Constraint", "structvotca_1_1xtp_1_1HirshfeldPartition_1_1Constraint.html", null ],
     [ "votca::xtp::ConvergenceAcc", "classvotca_1_1xtp_1_1ConvergenceAcc.html", null ],
+    [ "votca::xtp::CoreLevelCounter", "classvotca_1_1xtp_1_1CoreLevelCounter.html", null ],
     [ "votca::tools::Correlate", "classvotca_1_1tools_1_1Correlate.html", null ],
     [ "votca::xtp::ChargeResponseSolver::Coupling", "structvotca_1_1xtp_1_1ChargeResponseSolver_1_1Coupling.html", null ],
     [ "votca::xtp::CouplingBase", "classvotca_1_1xtp_1_1CouplingBase.html", [

@@ -249,6 +249,7 @@ var namespacevotca_1_1xtp =
     [ "CholeskyFactor", "classvotca_1_1xtp_1_1CholeskyFactor.html", "classvotca_1_1xtp_1_1CholeskyFactor" ],
     [ "ClassicalSegment", "classvotca_1_1xtp_1_1ClassicalSegment.html", "classvotca_1_1xtp_1_1ClassicalSegment" ],
     [ "ConvergenceAcc", "classvotca_1_1xtp_1_1ConvergenceAcc.html", "classvotca_1_1xtp_1_1ConvergenceAcc" ],
+    [ "CoreLevelCounter", "classvotca_1_1xtp_1_1CoreLevelCounter.html", "classvotca_1_1xtp_1_1CoreLevelCounter" ],
     [ "Coupling", "classvotca_1_1xtp_1_1Coupling.html", "classvotca_1_1xtp_1_1Coupling" ],
     [ "CouplingBase", "classvotca_1_1xtp_1_1CouplingBase.html", "classvotca_1_1xtp_1_1CouplingBase" ],
     [ "CptTable", "classvotca_1_1xtp_1_1CptTable.html", "classvotca_1_1xtp_1_1CptTable" ],
